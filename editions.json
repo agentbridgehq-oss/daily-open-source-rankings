@@ -1,6 +1,162 @@
 [
   {
     "id": "today",
+    "label": "Daily Edition — Tuesday, December 1, 2026",
+    "headline": "11,230 Stars in Five Days: Xbox Games Are Running on RTX Cards — Today's 10 Open-Source Breakouts",
+    "html": "<p>I'll be honest: I did not have \"Xbox games running on a graphics card\" on my card for December. A five-day-old repo called VIctory-NVIDIA pulled 3,600 stars in a day doing exactly that — Series X games, on an RTX card, with DLSS frame generation. And it's not the only Xbox compatibility layer on today's board.</p>\n\n    <p>Tuesday, December 1, 2026 is the day the hardware hackers crashed the agents' party. Half the list is still skills and agent tools, but the top of the chart belongs to people making expensive hardware do things it was never supposed to do. Here's the ten.</p>\n\n    <p><strong>1. trustno1-coder/VIctory-NVIDIA (★11,230, +3,600 today)</strong> — An Xbox Series compatibility layer tuned for NVIDIA RTX cards: Series X games at 2560×1440 with DLSS, frame generation from 2× to 6× on RTX 50 cards, an F1 settings menu and an F3 stats overlay. No game files in the repo — you bring your own dump. The fork foxhound is riding the same wave.</p>\n\n    <p><strong>2. stablyai/orca (★148,634, +3,300 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. It doesn't resell model access; it uses the ones you already pay for.</p>\n\n    <p><strong>3. elementalsouls/Claude-BugHunter (★30,954, +2,700 today)</strong> — Still the story of the month, and still number one on GitHub trending: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 30,000 stars yesterday and it's 46 stars from 31,000 this morning.</p>\n\n    <p><strong>4. morluto/rea (★485,534, +2,400 today)</strong> — Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally.</p>\n\n    <p><strong>5. QuixiAI/nvdriver (★2,704, +1,906 today)</strong> — A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs, built as a drop-in replacement for the proprietary driver — unmodified CUDA, PyTorch and nvidia-smi keep working. It also strips NVIDIA's software restrictions: higher HBM2 clocks on a Tesla V100, P2P, ReBAR and NVENC unlocked. Three days old.</p>\n\n    <p><strong>6. gary23w/f-ck_data_brokers (★3,439, +1,079 today)</strong> — A free Python script that sends opt-out and deletion requests to data brokers on your behalf. No dashboard, no subscription, no \"privacy suite\" upsell — just a script that does the tedious paperwork of getting your name off the lists that sell it. Four days old, and the most useful thing here for anyone who isn't a developer.</p>\n\n    <p><strong>7. google-gemini/demolab (★3,887, +735 today)</strong> — The Gemini team's own agent skills, open-sourced: deep-research spawns parallel subagents that verify primary sources and synthesize cited reports, and gemini-frontend-design steers your agent toward polished interfaces instead of default templates. Installs into Claude Code, Cursor and Codex.</p>\n\n    <p><strong>8. CloakHQ/CloakBrowser (★35,121, +727 today)</strong> — A Chromium build whose canvas, WebGL, font and automation fingerprints are changed in the C++ source — not patched at runtime, changed where the browser is built. Your Playwright or Puppeteer code stays exactly as it is; swap one import and the bot checks stop tripping. The newest binary asks for a free email key on first run.</p>\n\n    <p><strong>9. BaaRai/ARTEX (★27,715, +721 today)</strong> — Self-hosted, autonomous penetration testing that keeps its receipts. A planner splits your goal into intents, workers run real tools, and every finding carries the captured request and response as evidence. Scope rules and approval gates keep the autonomous part inside authorized boundaries. One Go binary, no cloud account.</p>\n\n    <p><strong>10. clipy-recorder/clipy (★1,779, +589 today)</strong> — The AI-native screen recorder. Its Claude Code plugin watches a YouTube, Loom or local video and summarizes it with a timestamp behind every claim, and a record button captures you demonstrating a bug so your agent sees what you said and what you clicked. Transcription runs on your machine, no account needed.</p>\n\n    <p>That's your ten. My pick? nvdriver — a free driver that makes your own graphics card yours again is the kind of open source that actually shifts power. If I've got an hour free, I'm running the data-brokers script first: deleting yourself from a few hundred lists is the rare chore that pays you back every day after.</p>\n\n    <p>Tomorrow's edition lands Wednesday morning. The questions I'm watching: VIctory is five days old and past 11,000 stars — does the Xbox-on-PC wave keep doubling, or does the fork eat the original? BugHunter is 46 stars from 31,000, and orca just passed 148,000 while the agent control-surface race stays wide open. Come back and see.</p>\n\n    <p class=\"footnote\">Star counts reflect the December 1 morning trending snapshot (GitHub Trending, Git of Anton, ghtrends.dev, GitDiscover, Trendar — Dec 1, 2026; star totals verified against api.github.com the same morning).</p>",
+    "projects": [
+      {
+        "rank": 1,
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "stars": "★11,230, +3,600 today",
+        "desc": "An Xbox Series compatibility layer tuned for NVIDIA RTX cards: Series X games at 2560×1440 with DLSS, frame generation from 2× to 6× on RTX 50 cards, an F1 settings menu and an F3 stats overlay. No game files in the repo — you bring your own dump. The fork foxhound is riding the same wave.",
+        "app": ""
+      },
+      {
+        "rank": 2,
+        "name": "stablyai/orca",
+        "stars": "★148,634, +3,300 today",
+        "desc": "Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. It doesn't resell model access; it uses the ones you already pay for.",
+        "app": "https://orca.dev"
+      },
+      {
+        "rank": 3,
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": "★30,954, +2,700 today",
+        "desc": "Still the story of the month, and still number one on GitHub trending: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 30,000 stars yesterday and it's 46 stars from 31,000 this morning.",
+        "app": "https://elementalsouls.github.io/Claude-BugHunter/"
+      },
+      {
+        "rank": 4,
+        "name": "morluto/rea",
+        "stars": "★485,534, +2,400 today",
+        "desc": "Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally.",
+        "app": "https://rea.tools"
+      },
+      {
+        "rank": 5,
+        "name": "QuixiAI/nvdriver",
+        "stars": "★2,704, +1,906 today",
+        "desc": "A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs, built as a drop-in replacement for the proprietary driver — unmodified CUDA, PyTorch and nvidia-smi keep working. It also strips NVIDIA's software restrictions: higher HBM2 clocks on a Tesla V100, P2P, ReBAR and NVENC unlocked. Three days old.",
+        "app": ""
+      },
+      {
+        "rank": 6,
+        "name": "gary23w/f-ck_data_brokers",
+        "stars": "★3,439, +1,079 today",
+        "desc": "A free Python script that sends opt-out and deletion requests to data brokers on your behalf. No dashboard, no subscription, no \"privacy suite\" upsell — just a script that does the tedious paperwork of getting your name off the lists that sell it. Four days old, and the most useful thing here for anyone who isn't a developer.",
+        "app": "https://agent.garrettstimpson.ca/remove"
+      },
+      {
+        "rank": 7,
+        "name": "google-gemini/demolab",
+        "stars": "★3,887, +735 today",
+        "desc": "The Gemini team's own agent skills, open-sourced: deep-research spawns parallel subagents that verify primary sources and synthesize cited reports, and gemini-frontend-design steers your agent toward polished interfaces instead of default templates. Installs into Claude Code, Cursor and Codex.",
+        "app": ""
+      },
+      {
+        "rank": 8,
+        "name": "CloakHQ/CloakBrowser",
+        "stars": "★35,121, +727 today",
+        "desc": "A Chromium build whose canvas, WebGL, font and automation fingerprints are changed in the C++ source — not patched at runtime, changed where the browser is built. Your Playwright or Puppeteer code stays exactly as it is; swap one import and the bot checks stop tripping. The newest binary asks for a free email key on first run.",
+        "app": "https://cloakbrowser.dev/"
+      },
+      {
+        "rank": 9,
+        "name": "BaaRai/ARTEX",
+        "stars": "★27,715, +721 today",
+        "desc": "Self-hosted, autonomous penetration testing that keeps its receipts. A planner splits your goal into intents, workers run real tools, and every finding carries the captured request and response as evidence. Scope rules and approval gates keep the autonomous part inside authorized boundaries. One Go binary, no cloud account.",
+        "app": ""
+      },
+      {
+        "rank": 10,
+        "name": "clipy-recorder/clipy",
+        "stars": "★1,779, +589 today",
+        "desc": "The AI-native screen recorder. Its Claude Code plugin watches a YouTube, Loom or local video and summarizes it with a timestamp behind every claim, and a record button captures you demonstrating a bug so your agent sees what you said and what you clicked. Transcription runs on your machine, no account needed.",
+        "app": "https://clipy.online"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30",
+    "label": "Daily Edition — Monday, November 30, 2026",
+    "headline": "30,312 Stars and Counting: The Bug-Hunting Skill Bundle Just Crossed 30K — Today's 10 Open-Source Breakouts",
+    "html": "<p>I'll be honest: I didn't expect the security wing to win the week. Seven days ago Claude-BugHunter sat at 18,877 stars. This morning it's 30,312 — up more than 11,000 in a week — and the rest of the board is following the same pattern. Skills, agents, and tools that make the software you already use do more, for free.</p>\n\n    <p>Monday, November 30, 2026 is the first edition in a week, and the chart split cleanly into three camps. Four of the ten are skills — plug-in brains for your coding agent. Two more are about making every app on your machine agent-native. And the rest are the practical half: a downloader, a clipper, a train-your-own-model kit, and a diagram tool. Every one of them is free and open source. That's the whole point of this board — why pay for the closed version when the open one is right here? Here's the ten.</p>\n\n    <p><strong>1. elementalsouls/Claude-BugHunter (★30,312, +1,516 today)</strong> — A Claude Code skill bundle for bug hunting and red-team work: 85 skills, 16 slash commands, 681 disclosed-report patterns across 24 vulnerability classes, plus enterprise identity and infrastructure attack matrices. It crossed 30,000 stars this week, and it's still pulling 1,500 a day. The skills wave has a security wing now, and it's winning.</p>\n\n    <p><strong>2. obra/superpowers (★330,905, +911 today)</strong> — An agentic skills framework and software development methodology that works. This is the other pillar of the skills wave: a way of building software with agents that actually holds together. At 330,905 stars it's the biggest name on today's board by a mile, and it's still gaining 900 a day.</p>\n\n    <p><strong>3. XiaoYouChR/Ghost-Downloader-3 (★22,052, +823 today)</strong> — The only downloader you need, says the repo — and the crowd agrees, up from 15,893 a week ago. HTTP, magnet and torrent, FTP, M3U8 and DASH streams, YouTube and Bilibili, across Windows, Mac, Linux and Android. Download managers never stop being useful, and this one is collecting everyone who outgrew the rest.</p>\n\n    <p><strong>4. firecrawl/firecrawl (★213,828, +794 today)</strong> — The knowledge infrastructure for your agents. It connects them to the web, and to Alexandria, its library of everything else. If your agent needs to read the live internet instead of guessing from training data, this is the pipe. Still gaining nearly 800 a day at 213,000 stars.</p>\n\n    <p><strong>5. mvanhorn/last30days-skill (★78,282, +763 today)</strong> — An AI agent skill that researches any topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then pulls it together into one grounded summary. Point it at a question, get back an answer with receipts. The research skill is the quiet one on this board, and it's the one I'd actually use every day.</p>\n\n    <p><strong>6. zhouxiaoka/autoclip (★19,511, +741 today)</strong> — The open-source OpusClip alternative: local-first AI clipping with an MCP server and zero subscriptions. Drop in a long video, a podcast or a stream, and it cuts ready-to-post clips with captions, covers and titles for TikTok, Shorts and Reels. Everything renders on your own machine, or fully offline with Ollama and Whisper.</p>\n\n    <p><strong>7. HKUDS/CLI-Anything (★68,887, +723 today)</strong> — \"Making ALL Software Agent-Native.\" It generates a command line for any software — Blender, FreeCAD, Obsidian, n8n, Kdenlive, more than a hundred apps — so your AI agent can drive the tools instead of watching you click. The CLI-Hub registry keeps growing, and this is the biggest idea on the board: the agent stops being a chatbot and starts being the user.</p>\n\n    <p><strong>8. cathrynlavery/diagram-design (★76,277, +683 today)</strong> — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor and more: 52 diagram types as self-contained HTML and SVG, no Mermaid mess. If your agent draws diagrams that look like a default template, this is the fix — taste, as a skill.</p>\n\n    <p><strong>9. jingyaogong/minimind (★73,756, +681 today)</strong> — Train your own 64M language model from scratch in two hours, for about three dollars of GPU time. The full pipeline is open: pretraining, fine-tuning, LoRA, RLHF, tool use, all written from scratch in PyTorch with no framework magic hiding the details. It's a model and a course in one repo.</p>\n\n    <p><strong>10. google-labs-code/stitch-skills (★14,903, +571 today)</strong> — Google Labs' library of Agent Skills built for the Stitch MCP server, following the Agent Skills open standard, so they work across Antigravity, Gemini CLI, Claude Code and Cursor. The smallest number on the board and the freshest name — a Google Labs project, open, and built for the standard everyone else is converging on.</p>\n\n    <p>That's your ten. My pick? CLI-Anything — because a skill makes one agent smarter, but a CLI makes every app on your machine agent-ready, and that's the bigger shift. If I've got an hour free, I'm training minimind first: two hours and three dollars to hold a model you built yourself is the kind of thing that changes how you think about the whole field.</p>\n\n    <p>Tomorrow's edition lands Tuesday morning. The question I'm watching: BugHunter is 688 stars from 31,000, and superpowers is still the biggest skills project on the board — does the security wing keep the crown, or does the framework catch up? And CLI-Anything's registry keeps adding apps every day, so the \"everything is agent-native\" list gets longer while we sleep. Come back and see.</p>\n\n    <p class=\"footnote\">Star counts reflect the November 30 morning trending snapshot (GitHub Trending, Nov 30, 2026; star totals verified against github.com and api.github.com the same morning).</p>",
+    "projects": [
+      {
+        "rank": 1,
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": "★30,312, +1,516 today",
+        "desc": "A Claude Code skill bundle for bug hunting and red-team work: 85 skills, 16 slash commands, 681 disclosed-report patterns across 24 vulnerability classes, plus enterprise identity and infrastructure attack matrices. It crossed 30,000 stars this week, and it's still pulling 1,500 a day. The skills wave has a security wing now, and it's winning.",
+        "app": "https://elementalsouls.github.io/Claude-BugHunter/"
+      },
+      {
+        "rank": 2,
+        "name": "obra/superpowers",
+        "stars": "★330,905, +911 today",
+        "desc": "An agentic skills framework and software development methodology that works. This is the other pillar of the skills wave: a way of building software with agents that actually holds together. At 330,905 stars it's the biggest name on today's board by a mile, and it's still gaining 900 a day.",
+        "app": ""
+      },
+      {
+        "rank": 3,
+        "name": "XiaoYouChR/Ghost-Downloader-3",
+        "stars": "★22,052, +823 today",
+        "desc": "The only downloader you need, says the repo — and the crowd agrees, up from 15,893 a week ago. HTTP, magnet and torrent, FTP, M3U8 and DASH streams, YouTube and Bilibili, across Windows, Mac, Linux and Android. Download managers never stop being useful, and this one is collecting everyone who outgrew the rest.",
+        "app": "https://gd.xychr.com/"
+      },
+      {
+        "rank": 4,
+        "name": "firecrawl/firecrawl",
+        "stars": "★213,828, +794 today",
+        "desc": "The knowledge infrastructure for your agents. It connects them to the web, and to Alexandria, its library of everything else. If your agent needs to read the live internet instead of guessing from training data, this is the pipe. Still gaining nearly 800 a day at 213,000 stars.",
+        "app": "https://firecrawl.dev"
+      },
+      {
+        "rank": 5,
+        "name": "mvanhorn/last30days-skill",
+        "stars": "★78,282, +763 today",
+        "desc": "An AI agent skill that researches any topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then pulls it together into one grounded summary. Point it at a question, get back an answer with receipts. The research skill is the quiet one on this board, and it's the one I'd actually use every day.",
+        "app": ""
+      },
+      {
+        "rank": 6,
+        "name": "zhouxiaoka/autoclip",
+        "stars": "★19,511, +741 today",
+        "desc": "The open-source OpusClip alternative: local-first AI clipping with an MCP server and zero subscriptions. Drop in a long video, a podcast or a stream, and it cuts ready-to-post clips with captions, covers and titles for TikTok, Shorts and Reels. Everything renders on your own machine, or fully offline with Ollama and Whisper.",
+        "app": "https://zhouxiaoka.github.io/autoclip_intro/"
+      },
+      {
+        "rank": 7,
+        "name": "HKUDS/CLI-Anything",
+        "stars": "★68,887, +723 today",
+        "desc": "\"Making ALL Software Agent-Native.\" It generates a command line for any software — Blender, FreeCAD, Obsidian, n8n, Kdenlive, more than a hundred apps — so your AI agent can drive the tools instead of watching you click. The CLI-Hub registry keeps growing, and this is the biggest idea on the board: the agent stops being a chatbot and starts being the user.",
+        "app": "https://clianything.cc/"
+      },
+      {
+        "rank": 8,
+        "name": "cathrynlavery/diagram-design",
+        "stars": "★76,277, +683 today",
+        "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor and more: 52 diagram types as self-contained HTML and SVG, no Mermaid mess. If your agent draws diagrams that look like a default template, this is the fix — taste, as a skill.",
+        "app": "https://diagramdesign.dev"
+      },
+      {
+        "rank": 9,
+        "name": "jingyaogong/minimind",
+        "stars": "★73,756, +681 today",
+        "desc": "Train your own 64M language model from scratch in two hours, for about three dollars of GPU time. The full pipeline is open: pretraining, fine-tuning, LoRA, RLHF, tool use, all written from scratch in PyTorch with no framework magic hiding the details. It's a model and a course in one repo.",
+        "app": ""
+      },
+      {
+        "rank": 10,
+        "name": "google-labs-code/stitch-skills",
+        "stars": "★14,903, +571 today",
+        "desc": "Google Labs' library of Agent Skills built for the Stitch MCP server, following the Agent Skills open standard, so they work across Antigravity, Gemini CLI, Claude Code and Cursor. The smallest number on the board and the freshest name — a Google Labs project, open, and built for the standard everyone else is converging on.",
+        "app": "https://stitch.withgoogle.com/docs/mcp/setup"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-23",
     "label": "Daily Edition — Monday, November 23, 2026",
     "headline": "19,340 Stars and Counting: Leonida's GTA 6 Rebuild Just Doubled Overnight — Today's 10 Open-Source Breakouts",
     "html": "<p>I'll be honest: I checked Leonida's star count twice this morning because I thought the page was glitching. Yesterday it sat at 9,848 stars. This morning it's 19,340 — it nearly doubled overnight, and the game still doesn't boot. That's the top of today's board, and honestly, the rest of the list is the more useful half.</p>\n\n    <p>Monday, November 23, 2026 is the day the chart split cleanly in two. One half is the GTA 6 recompilation circus. The other half is the agent wave getting sharper — a Rust tool that only ports the slow 5% of your app, a Chrome extension that kills Google's QR dance, and a whole fleet of coding agents you can run from your phone. Here's the ten.</p>\n\n    <p><strong>1. ItsNotRexed/Leonida (★19,340, +8,400 today)</strong> — The repo says it's a native PC recompilation of the Xbox version of Grand Theft Auto 6, built from your own copy: the console CPU is x86-64 like a PC, so game code runs natively while the system software is reimplemented, and all 26,503 RDNA2 shaders are translated to SPIR-V for Vulkan. The game does not boot yet, and the repo holds no game files. It nearly doubled overnight anyway — watch it, don't install it blind.</p>\n\n    <p><strong>2. pingdotgg/t3code (★73,607, +2,800 today)</strong> — One control surface for the coding agents already on your machine: Claude Code, Codex, Cursor, Grok Build, OpenCode, Antigravity and fx, driven from a phone, a web app or an Electron desktop app through your own subscriptions. Fourth appearance here, still pulling 2,800 a day.</p>\n\n    <p><strong>3. elementalsouls/Claude-BugHunter (★18,877, +1,800 today)</strong> — A Claude Code skill bundle for bug hunting and red-team work: 82 skills, 15 slash commands, 681 disclosed-report patterns across 24 vulnerability classes. Fifth day on the board and still gaining 1,800 a day — the skills wave has a security wing now.</p>\n\n    <p><strong>4. EL4CTEO/fast-anything (★2,682, +1,600 today)</strong> — Don't rewrite it in Rust — rewrite the 5% that's slow. It profiles your Python, Node or Ruby app, ranks the hot functions, hands just those to your coding agent as one-function Rust crates, then replays up to 500 recorded real calls against the release build to prove the port behaves the same. One marked block swaps the result in or out, byte for byte reversible.</p>\n\n    <p><strong>5. morluto/rea (★474,930, +1,400 today)</strong> — Point your agent at any app and learn how it works. It inspects native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. Still gaining 1,400 a day at nearly 475,000 stars.</p>\n\n    <p><strong>6. havenicec/google-qr-sms-helper (★3,949, +1,400 today)</strong> — A Chrome extension that switches Google's mandatory QR code verification back to standard 6-digit SMS verification, via an iPad Mini profile and an RPC fallback. No AI, no agents — just a small fix for a daily annoyance thousands of people hit every week.</p>\n\n    <p><strong>7. stablyai/orca (★133,891, +1,300 today)</strong> — Run a fleet of coding agents with your own subscription: Claude Code, Codex, Grok and more, each in its own worktree, on desktop, mobile or a remote runtime. Bots take requests from Slack, Linear or GitHub and come back with a tested pull request. YC-backed, 133,891 stars, still adding 1,300 a day.</p>\n\n    <p><strong>8. BaaRai/ARTEX (★16,982, +1,100 today)</strong> — A self-hosted, LLM-driven penetration testing platform, in an English mirror of the upstream project. A planner splits the goal into intents, workers run real tools, and every finding carries the captured request and response as evidence. Scope rules and approval gates keep autonomous actions inside authorized boundaries.</p>\n\n    <p><strong>9. Ebony-Vinyl/dsh-our-free-model (★84,682, +1,100 today)</strong> — A plugin for the DeepSeek Harness shell: install it and the model picker fills with free frontier models like DeepSeek V4.1 Flash and Kimi K3, no login or key needed. Free lanes come straight from OpenCode's Zen and Kilo AI's public gateways, re-pulled every refresh. A local OpenAI-compatible relay port lets other tools call the same models, and usage stats stay on the machine.</p>\n\n    <p><strong>10. XiaoYouChR/Ghost-Downloader-3 (★15,893, +1,000 today)</strong> — The only downloader you need, says the repo — a kitchen-sink downloader that keeps climbing: 15,893 stars and 1,000 more today. Download managers never stop being useful, and this one is collecting the crowd that outgrew the rest.</p>\n\n    <p>That's your ten. My pick? fast-anything — because a one-command experiment you can fully undo beats a rewrite you can't, and 500 recorded calls is proof, not a promise. If I've got an hour free, I'm installing orca first — a fleet of agents with a phone in my pocket is the setup the whole board is pointing at.</p>\n\n    <p>Tomorrow's edition lands Tuesday morning. The question I'm watching: Leonida is either the fastest-rising repo of the month or a claim that stalls the moment someone asks it to boot — either way, the next 24 hours will tell. And Claude-BugHunter is 1,123 stars from 20,000; if it crosses that line, the security wing of the skills wave takes the crown for real. Come back and see.</p>\n\n    <p class=\"footnote\">Star counts reflect the November 23 morning trending snapshot (GitHub Trending, Git of Anton, ghtrends.dev, OSS Today, GitDiscover — Nov 23, 2026).</p>",

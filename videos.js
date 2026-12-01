@@ -30,4 +30,6 @@ window.VIDEOS = [
   { src: '/assets/vid-pool-2026-11-18.mp4', poster: '/assets/vid-pool-2026-11-18-poster.jpg', title: 'A battery widget that beat the agents', sub: 'krisgfx9/Wireless-Device-Battery-Monitor — #1 on Nov 18.' },
   { src: '/assets/vid-pool-2026-11-22.mp4', poster: '/assets/vid-pool-2026-11-22-poster.jpg', title: 'A classic game, rebuilt in gold code', sub: 'ItsNotRexed/Leonida — #1 on Nov 22.' },
   { src: '/assets/vid-pool-2026-11-23.mp4', poster: '/assets/vid-pool-2026-11-23-poster.jpg', title: 'GTA 6, rebuilt in gold code', sub: 'ItsNotRexed/Leonida — #1 on Nov 23.' },
+  { src: '/assets/vid-pool-2026-11-30.mp4', poster: '/assets/vid-pool-2026-11-30-poster.jpg', title: 'The bug-hunting skill bundle that crossed 30K', sub: 'elementalsouls/Claude-BugHunter — #1 on Nov 30.' },
+  { src: '/assets/vid-pool-2026-12-01.mp4', poster: '/assets/vid-pool-2026-12-01-poster.jpg', title: 'Xbox games on an RTX card', sub: 'trustno1-coder/VIctory-NVIDIA — #1 on Dec 1.' },
 ];
