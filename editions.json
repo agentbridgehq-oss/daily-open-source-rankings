@@ -1,6 +1,84 @@
 [
   {
     "id": "today",
+    "label": "Daily Edition — Wednesday, December 2, 2026",
+    "headline": "Take-Two DMCA'd Yesterday's #1 Overnight — a Rust GPU Driver Just Took the Crown: Today's 10 Open-Source Breakouts",
+    "html": "<p>I'll be honest: yesterday's number one is gone. VIctory-NVIDIA — the Xbox-on-RTX compatibility layer that pulled 11,230 stars in five days — got hit with a DMCA takedown from Take-Two at 18:46 UTC yesterday, and GitHub now answers with a 451. The repo is blocked, the stars are frozen, and the wave didn't die. It just moved house. The fork is already on today's board, and the crown passed to something nobody saw coming: a Rust kernel driver that wants to replace NVIDIA's own.</p>\n\n    <p>Wednesday, December 2, 2026 is the day the chart split three ways. Hardware rebellion at the top, the agent tools still holding the middle, and Baidu dropping an image-to-SVG model into the mix. Ten projects, all free, all open source. Here's the ten.</p>\n    <p><strong>1. QuixiAI/nvdriver (★4,941, +2,237 today)</strong> — A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs, built as a drop-in replacement for the proprietary driver. Unmodified CUDA, PyTorch and nvidia-smi keep working, and it strips NVIDIA's software restrictions too: higher HBM2 clocks on a Tesla V100, P2P, ReBAR and NVENC unlocked. Four days old, nearly 5,000 stars, and the fastest riser on GitHub this morning.</p>\n    <p><strong>2. stablyai/orca (★150,756, +2,122 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. It doesn't resell model access; it uses the ones you already pay for. Past 150,000 stars this morning.</p>\n    <p><strong>3. elementalsouls/Claude-BugHunter (★32,500, +1,546 today)</strong> — Still number one on GitHub trending, and still the story of the month: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 32,000 stars this morning and it's not slowing down.</p>\n    <p><strong>4. morluto/rea (★486,772, +1,238 today)</strong> — Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. Nearly half a million stars now.</p>\n    <p><strong>5. baidu/Unlimited-SVG (★1,792, +1,046 today)</strong> — Baidu's multimodal model that redraws any image as a structured, editable SVG — layered, editable shapes instead of a stack of traced pixel paths. One estimate puts local inference on a 12GB GPU. Seven days old, and the most interesting model drop on the board this week.</p>\n    <p><strong>6. readmet3xt-lab/foxhound (★3,070, +961 today)</strong> — The fork carrying the Xbox-on-PC wave after the takedown: a compatibility layer that runs Xbox Series executables on Windows, with console Direct3D 12 and GPU shaders translated to PC Direct3D 12, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far. No game files in the repo — you bring your own.</p>\n    <p><strong>7. alesha-pro/llm.asm (★4,704, +767 today)</strong> — Qwen3-0.6B inference in 12 KB, a bare-metal bootable OS in 22 KB, and a from-scratch Mini-GPT trainer with a live Braille TUI in 32 KB — all in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. Six days old, and the most absurdly small thing on the board.</p>\n    <p><strong>8. nexu-io/opengame (★4,790, +764 today)</strong> — The Super Game Agent: ship your first $100K game with AI. Unity and Unreal for 20+ coding agents — Claude Code, Codex, DeepSeek — with 100+ viral games to remix, and publishing to TapTap, WeChat, Douyin, Telegram and itch.io. Six days old.</p>\n    <p><strong>9. ProjectLeonida/mandy (★4,862, +721 today)</strong> — A continuation of Leonida, the Xbox-to-PC port interface for GTA VI. The Leonida effort keeps going under a new name, and the crowd followed it: 4,862 stars in nine days.</p>\n    <p><strong>10. antfu/img-auto-parallax (★697, +471 today)</strong> — An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. One day old, from Anthony Fu, and the smallest number on the board — but the freshest idea here, and the one I'd bet on for tomorrow.</p>\n\n    <p>That's your ten. My pick? nvdriver — a free driver that makes your own graphics card yours again is the kind of open source that actually shifts power. If I've got an hour free, I'm trying llm.asm first: a whole language model in 12 KB of assembly is the kind of thing that rewires how you think about what's possible.</p>\n\n    <p>Tomorrow's edition lands Thursday morning. The questions I'm watching: foxhound is the fork now — does Take-Two come for it too, or does the wave outrun the lawyers? BugHunter is 500 stars from 33,000, nvdriver is 59 from 5,000, and img-auto-parallax is one day old with the sharpest idea on the list. Come back and see.</p>\n\n    <p class=\"footnote\">Star counts reflect the December 2 morning trending snapshot (GitHub Trending, Trendoday, Trendar, GitDiscover, Gitwal — Dec 2, 2026; star totals verified against api.github.com the same morning).</p>",
+    "projects": [
+      {
+        "rank": 1,
+        "name": "QuixiAI/nvdriver",
+        "stars": "★4,941, +2,237 today",
+        "desc": "A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs, built as a drop-in replacement for the proprietary driver. Unmodified CUDA, PyTorch and nvidia-smi keep working, and it strips NVIDIA's software restrictions too: higher HBM2 clocks on a Tesla V100, P2P, ReBAR and NVENC unlocked. Four days old, nearly 5,000 stars, and the fastest riser on GitHub this morning.",
+        "app": ""
+      },
+      {
+        "rank": 2,
+        "name": "stablyai/orca",
+        "stars": "★150,756, +2,122 today",
+        "desc": "Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. It doesn't resell model access; it uses the ones you already pay for. Past 150,000 stars this morning.",
+        "app": "https://orca.dev"
+      },
+      {
+        "rank": 3,
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": "★32,500, +1,546 today",
+        "desc": "Still number one on GitHub trending, and still the story of the month: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 32,000 stars this morning and it's not slowing down.",
+        "app": "https://elementalsouls.github.io/Claude-BugHunter/"
+      },
+      {
+        "rank": 4,
+        "name": "morluto/rea",
+        "stars": "★486,772, +1,238 today",
+        "desc": "Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. Nearly half a million stars now.",
+        "app": "https://rea.tools"
+      },
+      {
+        "rank": 5,
+        "name": "baidu/Unlimited-SVG",
+        "stars": "★1,792, +1,046 today",
+        "desc": "Baidu's multimodal model that redraws any image as a structured, editable SVG — layered, editable shapes instead of a stack of traced pixel paths. One estimate puts local inference on a 12GB GPU. Seven days old, and the most interesting model drop on the board this week.",
+        "app": ""
+      },
+      {
+        "rank": 6,
+        "name": "readmet3xt-lab/foxhound",
+        "stars": "★3,070, +961 today",
+        "desc": "The fork carrying the Xbox-on-PC wave after the takedown: a compatibility layer that runs Xbox Series executables on Windows, with console Direct3D 12 and GPU shaders translated to PC Direct3D 12, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far. No game files in the repo — you bring your own.",
+        "app": ""
+      },
+      {
+        "rank": 7,
+        "name": "alesha-pro/llm.asm",
+        "stars": "★4,704, +767 today",
+        "desc": "Qwen3-0.6B inference in 12 KB, a bare-metal bootable OS in 22 KB, and a from-scratch Mini-GPT trainer with a live Braille TUI in 32 KB — all in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. Six days old, and the most absurdly small thing on the board.",
+        "app": ""
+      },
+      {
+        "rank": 8,
+        "name": "nexu-io/opengame",
+        "stars": "★4,790, +764 today",
+        "desc": "The Super Game Agent: ship your first $100K game with AI. Unity and Unreal for 20+ coding agents — Claude Code, Codex, DeepSeek — with 100+ viral games to remix, and publishing to TapTap, WeChat, Douyin, Telegram and itch.io. Six days old.",
+        "app": ""
+      },
+      {
+        "rank": 9,
+        "name": "ProjectLeonida/mandy",
+        "stars": "★4,862, +721 today",
+        "desc": "A continuation of Leonida, the Xbox-to-PC port interface for GTA VI. The Leonida effort keeps going under a new name, and the crowd followed it: 4,862 stars in nine days.",
+        "app": "https://discord.gg/Ap3K3dV9V"
+      },
+      {
+        "rank": 10,
+        "name": "antfu/img-auto-parallax",
+        "stars": "★697, +471 today",
+        "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. One day old, from Anthony Fu, and the smallest number on the board — but the freshest idea here, and the one I'd bet on for tomorrow.",
+        "app": "https://img-auto-parallax.vercel.app"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01",
     "label": "Daily Edition — Tuesday, December 1, 2026",
     "headline": "11,230 Stars in Five Days: Xbox Games Are Running on RTX Cards — Today's 10 Open-Source Breakouts",
     "html": "<p>I'll be honest: I did not have \"Xbox games running on a graphics card\" on my card for December. A five-day-old repo called VIctory-NVIDIA pulled 3,600 stars in a day doing exactly that — Series X games, on an RTX card, with DLSS frame generation. And it's not the only Xbox compatibility layer on today's board.</p>\n\n    <p>Tuesday, December 1, 2026 is the day the hardware hackers crashed the agents' party. Half the list is still skills and agent tools, but the top of the chart belongs to people making expensive hardware do things it was never supposed to do. Here's the ten.</p>\n\n    <p><strong>1. trustno1-coder/VIctory-NVIDIA (★11,230, +3,600 today)</strong> — An Xbox Series compatibility layer tuned for NVIDIA RTX cards: Series X games at 2560×1440 with DLSS, frame generation from 2× to 6× on RTX 50 cards, an F1 settings menu and an F3 stats overlay. No game files in the repo — you bring your own dump. The fork foxhound is riding the same wave.</p>\n\n    <p><strong>2. stablyai/orca (★148,634, +3,300 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. It doesn't resell model access; it uses the ones you already pay for.</p>\n\n    <p><strong>3. elementalsouls/Claude-BugHunter (★30,954, +2,700 today)</strong> — Still the story of the month, and still number one on GitHub trending: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 30,000 stars yesterday and it's 46 stars from 31,000 this morning.</p>\n\n    <p><strong>4. morluto/rea (★485,534, +2,400 today)</strong> — Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally.</p>\n\n    <p><strong>5. QuixiAI/nvdriver (★2,704, +1,906 today)</strong> — A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs, built as a drop-in replacement for the proprietary driver — unmodified CUDA, PyTorch and nvidia-smi keep working. It also strips NVIDIA's software restrictions: higher HBM2 clocks on a Tesla V100, P2P, ReBAR and NVENC unlocked. Three days old.</p>\n\n    <p><strong>6. gary23w/f-ck_data_brokers (★3,439, +1,079 today)</strong> — A free Python script that sends opt-out and deletion requests to data brokers on your behalf. No dashboard, no subscription, no \"privacy suite\" upsell — just a script that does the tedious paperwork of getting your name off the lists that sell it. Four days old, and the most useful thing here for anyone who isn't a developer.</p>\n\n    <p><strong>7. google-gemini/demolab (★3,887, +735 today)</strong> — The Gemini team's own agent skills, open-sourced: deep-research spawns parallel subagents that verify primary sources and synthesize cited reports, and gemini-frontend-design steers your agent toward polished interfaces instead of default templates. Installs into Claude Code, Cursor and Codex.</p>\n\n    <p><strong>8. CloakHQ/CloakBrowser (★35,121, +727 today)</strong> — A Chromium build whose canvas, WebGL, font and automation fingerprints are changed in the C++ source — not patched at runtime, changed where the browser is built. Your Playwright or Puppeteer code stays exactly as it is; swap one import and the bot checks stop tripping. The newest binary asks for a free email key on first run.</p>\n\n    <p><strong>9. BaaRai/ARTEX (★27,715, +721 today)</strong> — Self-hosted, autonomous penetration testing that keeps its receipts. A planner splits your goal into intents, workers run real tools, and every finding carries the captured request and response as evidence. Scope rules and approval gates keep the autonomous part inside authorized boundaries. One Go binary, no cloud account.</p>\n\n    <p><strong>10. clipy-recorder/clipy (★1,779, +589 today)</strong> — The AI-native screen recorder. Its Claude Code plugin watches a YouTube, Loom or local video and summarizes it with a timestamp behind every claim, and a record button captures you demonstrating a bug so your agent sees what you said and what you clicked. Transcription runs on your machine, no account needed.</p>\n\n    <p>That's your ten. My pick? nvdriver — a free driver that makes your own graphics card yours again is the kind of open source that actually shifts power. If I've got an hour free, I'm running the data-brokers script first: deleting yourself from a few hundred lists is the rare chore that pays you back every day after.</p>\n\n    <p>Tomorrow's edition lands Wednesday morning. The questions I'm watching: VIctory is five days old and past 11,000 stars — does the Xbox-on-PC wave keep doubling, or does the fork eat the original? BugHunter is 46 stars from 31,000, and orca just passed 148,000 while the agent control-surface race stays wide open. Come back and see.</p>\n\n    <p class=\"footnote\">Star counts reflect the December 1 morning trending snapshot (GitHub Trending, Git of Anton, ghtrends.dev, GitDiscover, Trendar — Dec 1, 2026; star totals verified against api.github.com the same morning).</p>",

@@ -32,4 +32,5 @@ window.VIDEOS = [
   { src: '/assets/vid-pool-2026-11-23.mp4', poster: '/assets/vid-pool-2026-11-23-poster.jpg', title: 'GTA 6, rebuilt in gold code', sub: 'ItsNotRexed/Leonida — #1 on Nov 23.' },
   { src: '/assets/vid-pool-2026-11-30.mp4', poster: '/assets/vid-pool-2026-11-30-poster.jpg', title: 'The bug-hunting skill bundle that crossed 30K', sub: 'elementalsouls/Claude-BugHunter — #1 on Nov 30.' },
   { src: '/assets/vid-pool-2026-12-01.mp4', poster: '/assets/vid-pool-2026-12-01-poster.jpg', title: 'Xbox games on an RTX card', sub: 'trustno1-coder/VIctory-NVIDIA — #1 on Dec 1.' },
+  { src: '/assets/vid-pool-2026-12-02.mp4', poster: '/assets/vid-pool-2026-12-02-poster.jpg', title: 'A Rust driver that wants to replace NVIDIA\'s own', sub: 'QuixiAI/nvdriver — #1 on Dec 2.' },
 ];
