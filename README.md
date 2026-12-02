@@ -8,22 +8,22 @@ The **Top 10 open-source projects most likely to blow up**, ranked and written u
 2. **Create a free account** — https://daily-open-source-rankings.netlify.app/join.html — name + email, and the Top 10 lands in your inbox every morning. Free forever, no card, unsubscribe anytime.
 3. **Grab the free Starter Stack** — 12 free tools that replace paid subscriptions, on the Stan store: https://stan.store/hunter82
 
-## Latest Top 10 — November 22, 2026
+## Latest Top 10 — December 2, 2026
 
-**GTA 6 isn't even out yet — and someone already claims they rebuilt it for your PC.** Nearly 10,000 people grabbed it in two days. Is it real? Treat it as a promise, not a fact — but it's the wildest thing on today's list. It's #1 in today's Top 10 free AI tools, every one explained in plain English: what it does, why you'd want it, no tech degree needed.
+**Your graphics card is holding back on you — and a free tool just unlocked it.** A brand-new free download replaces the software that runs your NVIDIA graphics card and switches on features the card maker keeps locked: faster video encoding, higher memory speeds, and more. It's #1 in today's Top 10 free tools, every one explained in plain English: what it does, why you'd want it, no tech degree needed. Yesterday's #1 — the tool that ran Xbox games on a PC — got taken down overnight, and its copy is already carrying on at #6.
 
 Read the full list free: https://daily-open-source-rankings.netlify.app — a new Top 10 lands every morning. Subscribe on the site and it comes to your inbox.
 
-1. **Leonida** — a project that claims to rebuild GTA 6 for the PC, before the game is even out (+5,800 in two days) — https://github.com/ItsNotRexed/Leonida
-2. **Claude BugHunter** — 82 AI skills that hunt security holes in your code before hackers do (+1,803) — https://github.com/elementalsouls/Claude-BugHunter
-3. **t3code** — one remote control for every AI coding helper on your computer (+1,800) — https://github.com/pingdotgg/t3code
-4. **misterdownloadmanager** — a clean download manager built from scratch, no junk bundled in (+1,700) — https://github.com/anefzaoui/misterdownloadmanager
-5. **ARTEX** — a self-hosted AI security tester that probes your own systems for weaknesses (+1,500) — https://github.com/BaaRai/ARTEX
-6. **rea** — point your AI helper at any app and it explains how the app works (+1,300) — https://github.com/morluto/rea
-7. **firecrawl** — search, scrape and pull data from 550+ sources through one connection (+1,006) — https://github.com/firecrawl/firecrawl
-8. **superpowers** — a step-by-step method that turns your AI coding helper into a disciplined partner (+883) — https://github.com/obra/superpowers
-9. **CLI-Anything** — turns any software into something your AI helper can actually use (+769) — https://github.com/HKUDS/CLI-Anything
-10. **autoclip** — paste one link and it cuts a long video into short clips with captions, ready to post (+683) — https://github.com/zhouxiaoka/autoclip
+1. **nvdriver** — a free replacement driver that unlocks hidden features on your own graphics card (+2,237 today) — https://github.com/QuixiAI/nvdriver
+2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+2,122) — https://github.com/stablyai/orca
+3. **Claude-BugHunter** — 85 add-ons that help your coding helper find security holes before hackers do (+1,546) — https://github.com/elementalsouls/Claude-BugHunter
+4. **rea** — point your AI helper at any app and it explains how the app works (+1,238) — https://github.com/morluto/rea
+5. **Unlimited-SVG** — turns any picture into a drawing you can edit, layer by layer (+1,046) — https://github.com/baidu/Unlimited-SVG
+6. **foxhound** — the copy of yesterday's Xbox-on-PC tool, carrying the wave after the takedown (+961) — https://github.com/readmet3xt-lab/foxhound
+7. **llm.asm** — a whole AI that fits in 12 KB, smaller than a photo (+767) — https://github.com/alesha-pro/llm.asm
+8. **opengame** — build and ship your own game with AI helpers, then publish it (+764) — https://github.com/nexu-io/opengame
+9. **mandy** — the Xbox-to-PC rebuild for GTA VI continues under a new name (+721) — https://github.com/ProjectLeonida/mandy
+10. **img-auto-parallax** — makes any photo move with depth and parallax, right on your phone (+471) — https://github.com/antfu/img-auto-parallax
 
 Want the step-by-step system for using AI to make money? That's on the Stan store: https://stan.store/hunter82
 
