@@ -8,22 +8,22 @@ The **Top 10 open-source projects most likely to blow up**, ranked and written u
 2. **Create a free account** — https://daily-open-source-rankings.netlify.app/join.html — name + email, and the Top 10 lands in your inbox every morning. Free forever, no card, unsubscribe anytime.
 3. **Grab the free Starter Stack** — 12 free tools that replace paid subscriptions, on the Stan store: https://stan.store/hunter82
 
-## Latest Top 10 — December 2, 2026
+## Latest Top 10 — December 3, 2026
 
-**Your graphics card is holding back on you — and a free tool just unlocked it.** A brand-new free download replaces the software that runs your NVIDIA graphics card and switches on features the card maker keeps locked: faster video encoding, higher memory speeds, and more. It's #1 in today's Top 10 free tools, every one explained in plain English: what it does, why you'd want it, no tech degree needed. Yesterday's #1 — the tool that ran Xbox games on a PC — got taken down overnight, and its copy is already carrying on at #6.
+**A free tool smaller than a photo just rebuilt the world's best free 3D program — now AI can build real 3D models for you.** The #1 tool today is a tiny 1.2 MB download that recreates Blender — the free program artists use to build 3D models — in a form AI can drive directly, so it can shape real 3D objects instead of just describing them. It went from zero to nearly 3,000 fans in under a day, the fastest rise this year. Also on the list: a way to run Mac apps on your Windows PC, and the Xbox-games-on-PC wave is still going after the takedown. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
 
 Read the full list free: https://daily-open-source-rankings.netlify.app — a new Top 10 lands every morning. Subscribe on the site and it comes to your inbox.
 
-1. **nvdriver** — a free replacement driver that unlocks hidden features on your own graphics card (+2,237 today) — https://github.com/QuixiAI/nvdriver
-2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+2,122) — https://github.com/stablyai/orca
-3. **Claude-BugHunter** — 85 add-ons that help your coding helper find security holes before hackers do (+1,546) — https://github.com/elementalsouls/Claude-BugHunter
-4. **rea** — point your AI helper at any app and it explains how the app works (+1,238) — https://github.com/morluto/rea
-5. **Unlimited-SVG** — turns any picture into a drawing you can edit, layer by layer (+1,046) — https://github.com/baidu/Unlimited-SVG
-6. **foxhound** — the copy of yesterday's Xbox-on-PC tool, carrying the wave after the takedown (+961) — https://github.com/readmet3xt-lab/foxhound
-7. **llm.asm** — a whole AI that fits in 12 KB, smaller than a photo (+767) — https://github.com/alesha-pro/llm.asm
-8. **opengame** — build and ship your own game with AI helpers, then publish it (+764) — https://github.com/nexu-io/opengame
-9. **mandy** — the Xbox-to-PC rebuild for GTA VI continues under a new name (+721) — https://github.com/ProjectLeonida/mandy
-10. **img-auto-parallax** — makes any photo move with depth and parallax, right on your phone (+471) — https://github.com/antfu/img-auto-parallax
+1. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+2,918 today) — https://github.com/wrong-nebula/forma
+2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+2,570) — https://github.com/stablyai/orca
+3. **WSM** — run Mac apps on your Windows PC (+1,708) — https://github.com/mxhm11cr/WSM
+4. **Claude-BugHunter** — 85 add-ons that help your coding helper find security holes before hackers do (+1,379) — https://github.com/elementalsouls/Claude-BugHunter
+5. **rea** — point your AI helper at any app and it explains how the app works (+1,248) — https://github.com/morluto/rea
+6. **nvdriver** — a free replacement driver that unlocks hidden features on your own graphics card (+1,085) — https://github.com/QuixiAI/nvdriver
+7. **superpowers** — a step-by-step method for building software with AI helpers (+973) — https://github.com/obra/superpowers
+8. **llm.asm** — a whole AI that fits in 12 KB, smaller than a photo (+660) — https://github.com/alesha-pro/llm.asm
+9. **Unlimited-SVG** — turns any picture into a drawing you can edit, layer by layer (+564) — https://github.com/baidu/Unlimited-SVG
+10. **mandy** — the Xbox-games-on-PC rebuild keeps going under a new name (+441) — https://github.com/ProjectLeonida/mandy
 
 Want the step-by-step system for using AI to make money? That's on the Stan store: https://stan.store/hunter82
 
