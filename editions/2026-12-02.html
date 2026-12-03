@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dec 2, 2026 Edition — The Open Source</title>
+<meta name="description" content="Daily edition, Wednesday, December 2, 2026: Take-Two DMCA&#x27;d Yesterday&#x27;s #1 Overnight — a Rust GPU Driver Just Took the Crown: Today&#x27;s 10 Open-Source Breakouts">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Open Source">
+<meta property="og:title" content="Take-Two DMCA&#x27;d Yesterday&#x27;s #1 Overnight — a Rust GPU Driver Just Took the Crown: Today&#x27;s 10 Open-Source Breakouts">
+<meta property="og:description" content="The 10 open-source projects most likely to blow up — daily edition, Wednesday, December 2, 2026.">
+<meta property="og:url" content="https://daily-open-source-rankings.netlify.app/editions/2026-12-02.html">
+<meta property="og:image" content="https://daily-open-source-rankings.netlify.app/images/banner-2026-12-02.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a1120'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23d4af37' font-family='Arial' font-weight='bold'%3E10%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="page-veil on" aria-hidden="true"></div>
+<script src="/assets/page-transition.js"></script>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="brand">The Open Source</p>
+    <p class="tagline">The 10 open-source projects most likely to blow up — every morning.</p>
+    <nav class="topnav">
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <div class="banner">
+    <img src="/images/banner-2026-12-02.webp" alt="The Open Source — daily edition header banner" width="2352" height="1008">
+  </div>
+
+  <!-- Ad slot: leaderboard (728x90) — reserved for a future ad network. Empty until ads are enabled. -->
+  <div class="ad-slot ad-leaderboard" aria-hidden="true"></div>
+
+  <article>
+    <p class="edition-meta">Daily Edition — Wednesday, December 2, 2026</p>
+    <h1>Take-Two DMCA&#x27;d Yesterday&#x27;s #1 Overnight — a Rust GPU Driver Just Took the Crown: Today&#x27;s 10 Open-Source Breakouts</h1>
+
+<p>I'll be honest: yesterday's number one is gone. VIctory-NVIDIA — the Xbox-on-RTX compatibility layer that pulled 11,230 stars in five days — got hit with a DMCA takedown from Take-Two at 18:46 UTC yesterday, and GitHub now answers with a 451. The repo is blocked, the stars are frozen, and the wave didn't die. It just moved house. The fork is already on today's board, and the crown passed to something nobody saw coming: a Rust kernel driver that wants to replace NVIDIA's own.</p>
+
+    <p>Wednesday, December 2, 2026 is the day the chart split three ways. Hardware rebellion at the top, the agent tools still holding the middle, and Baidu dropping an image-to-SVG model into the mix. Ten projects, all free, all open source. Here's the ten.</p>
+    <p><strong>1. QuixiAI/nvdriver (★4,941, +2,237 today)</strong> — A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs, built as a drop-in replacement for the proprietary driver. Unmodified CUDA, PyTorch and nvidia-smi keep working, and it strips NVIDIA's software restrictions too: higher HBM2 clocks on a Tesla V100, P2P, ReBAR and NVENC unlocked. Four days old, nearly 5,000 stars, and the fastest riser on GitHub this morning.</p>
+    <p><strong>2. stablyai/orca (★150,756, +2,122 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. It doesn't resell model access; it uses the ones you already pay for. Past 150,000 stars this morning.</p>
+    <p><strong>3. elementalsouls/Claude-BugHunter (★32,500, +1,546 today)</strong> — Still number one on GitHub trending, and still the story of the month: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 32,000 stars this morning and it's not slowing down.</p>
+    <p><strong>4. morluto/rea (★486,772, +1,238 today)</strong> — Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. Nearly half a million stars now.</p>
+    <p><strong>5. baidu/Unlimited-SVG (★1,792, +1,046 today)</strong> — Baidu's multimodal model that redraws any image as a structured, editable SVG — layered, editable shapes instead of a stack of traced pixel paths. One estimate puts local inference on a 12GB GPU. Seven days old, and the most interesting model drop on the board this week.</p>
+    <p><strong>6. readmet3xt-lab/foxhound (★3,070, +961 today)</strong> — The fork carrying the Xbox-on-PC wave after the takedown: a compatibility layer that runs Xbox Series executables on Windows, with console Direct3D 12 and GPU shaders translated to PC Direct3D 12, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far. No game files in the repo — you bring your own.</p>
+    <p><strong>7. alesha-pro/llm.asm (★4,704, +767 today)</strong> — Qwen3-0.6B inference in 12 KB, a bare-metal bootable OS in 22 KB, and a from-scratch Mini-GPT trainer with a live Braille TUI in 32 KB — all in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. Six days old, and the most absurdly small thing on the board.</p>
+    <p><strong>8. nexu-io/opengame (★4,790, +764 today)</strong> — The Super Game Agent: ship your first $100K game with AI. Unity and Unreal for 20+ coding agents — Claude Code, Codex, DeepSeek — with 100+ viral games to remix, and publishing to TapTap, WeChat, Douyin, Telegram and itch.io. Six days old.</p>
+    <p><strong>9. ProjectLeonida/mandy (★4,862, +721 today)</strong> — A continuation of Leonida, the Xbox-to-PC port interface for GTA VI. The Leonida effort keeps going under a new name, and the crowd followed it: 4,862 stars in nine days.</p>
+    <p><strong>10. antfu/img-auto-parallax (★697, +471 today)</strong> — An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device. One day old, from Anthony Fu, and the smallest number on the board — but the freshest idea here, and the one I'd bet on for tomorrow.</p>
+
+    <p>That's your ten. My pick? nvdriver — a free driver that makes your own graphics card yours again is the kind of open source that actually shifts power. If I've got an hour free, I'm trying llm.asm first: a whole language model in 12 KB of assembly is the kind of thing that rewires how you think about what's possible.</p>
+
+    <p>Tomorrow's edition lands Thursday morning. The questions I'm watching: foxhound is the fork now — does Take-Two come for it too, or does the wave outrun the lawyers? BugHunter is 500 stars from 33,000, nvdriver is 59 from 5,000, and img-auto-parallax is one day old with the sharpest idea on the list. Come back and see.</p>
+
+    <p class="footnote">Star counts reflect the December 2 morning trending snapshot (GitHub Trending, Trendoday, Trendar, GitDiscover, Gitwal — Dec 2, 2026; star totals verified against api.github.com the same morning).</p>
+
+    </article>
+
+  <section class="subscribe" id="subscribe-bottom">
+    <h2>Get the Top 10 in your inbox</h2>
+    <p>Every edition, the moment it drops — the open-source projects about to blow up, before everyone else finds them.</p>
+    <form name="rankings-subscribers" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="rankings-subscribers">
+      <p class="hp"><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
+      <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="fineprint">One email per edition. No spam, unsubscribe anytime.</p>
+  </section>
+
+  <section class="section-block prev-edition">
+    <h2>Latest edition</h2>
+    <p><a href="/">Read today's Top 10 on the homepage</a></p>
+  </section>
+
+  <!-- Ad slot: page bottom (728x90) — reserved for a future ad network. Empty until ads are enabled. -->
+  <div class="ad-slot ad-bottom" aria-hidden="true"></div>
+
+  <footer>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="https://stan.store/hunter82">Stan Store</a>
+    </nav>
+    <p>The Open Source.</p>
+    <p>© 2026 The Open Source. Rankings are editorial picks, not endorsements.</p>
+  </footer>
+
+</div>
+</body>
+</html>
