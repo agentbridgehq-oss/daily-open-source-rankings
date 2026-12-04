@@ -1,6 +1,84 @@
 window.EDITIONS = [
   {
     "id": "today",
+    "label": "Daily Edition — Friday, December 4, 2026",
+    "headline": "forma Doubled Overnight to 6,684 Stars — and a 9,600-Star Inference Engine Crashed the Week: Today's 10 Open-Source Breakouts",
+    "html": "<p>I'll be honest: I thought forma had already peaked. Yesterday it went from zero to 2,918 stars in nineteen hours, and I figured that was the spike — the kind of one-day firework this board sees every few weeks. Then it more than doubled. 6,684 stars this morning, another 3,766 in a single day. A 1.2 MB Rust rewrite of headless Blender is now the fastest-moving repo on GitHub two days running, and everything else on the board is fighting for second place.</p>\n\n    <p>Friday, December 4, 2026 is the day the chart split three ways. The agents still own the middle — orca past 155,000, BugHunter past 35,000, rea closing on half a million. The fresh blood is infrastructure: an inference engine that spreads models across your GPU, RAM and SSD so they run on an everyday laptop, and Microsoft shipping an agent harness with a 200-word runtime description and exactly one tool. Ten projects, all free, all open source. Here's the ten.</p>\n\n    <p><strong>1. wrong-nebula/forma (★6,684, +3,766 today)</strong> — A 1.2 MB pure-Rust rewrite of headless Blender, built for AI agents: a 3D B-rep modeling engine with a CLI, a WASM build and an MCP server, so an agent can shape real geometry instead of describing it. Created on December 2, 6,684 stars by this morning. Nothing else on the board is moving this fast, and now it's done it twice.</p>\n\n    <p><strong>2. stablyai/orca (★155,632, +2,306 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. Past 155,000 stars and still the second-fastest riser on the board.</p>\n\n    <p><strong>3. elementalsouls/Claude-BugHunter (★35,049, +1,170 today)</strong> — Still number one on GitHub's frozen trending page, and still the story of the month: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 35,000 stars this morning and it's not slowing down.</p>\n\n    <p><strong>4. morluto/rea (★489,100, +1,080 today)</strong> — Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. Nearly half a million stars now.</p>\n\n    <p><strong>5. mxhm11cr/WSM (★2,781, +1,073 today)</strong> — Runs macOS applications on your Windows desktop, with a background runtime and integrated app windows. It's Wine in reverse, and it's the kind of idea that sounds impossible until somebody ships it. One honest flag: Apple's license terms for macOS components are the obvious question hanging over it.</p>\n\n    <p><strong>6. magnitudedev/magnitude (★9,694, +9,600 this week)</strong> — An open-source inference engine that spreads models across your GPU, RAM and SSD so they run on everyday Macs and PCs — Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. It sat quiet since June, then gained nearly 9,600 stars this week and took the top spot on the weekly chart. The idea is simple: your whole machine is the accelerator, not just the graphics card.</p>\n\n    <p><strong>7. firecrawl/firecrawl (★216,663, +966 today)</strong> — The knowledge infrastructure for your agents. It turns entire websites into clean LLM-ready markdown, handling anti-bot protections, JavaScript rendering and dynamic pages along the way. If your agent needs to read the live internet instead of guessing from training data, this is the pipe. Past 216,000 stars.</p>\n\n    <p><strong>8. BaaRai/ARTEX (★31,844, +811 today)</strong> — Self-hosted, autonomous penetration testing that keeps its receipts. A planner splits your goal into intents, workers run real tools, and every finding carries the captured request and response as evidence. Scope rules and approval gates keep the autonomous part inside authorized boundaries. One Go binary, no cloud account. Past 31,000 stars.</p>\n\n    <p><strong>9. obra/superpowers (★332,597, +704 today)</strong> — An agentic skills framework and software development methodology that just works — the workflow layer a lot of the agent tools on this board are quietly built on. Past 332,000 stars, and the steadiest climber in the top ten.</p>\n\n    <p><strong>10. microsoft/FreeHand (★1,472, +528 today)</strong> — Microsoft's minimal agent harness, and the debut on today's board: a runtime description of about 200 words, one bash tool, and context the model prunes itself. No rules, no scaffolding, no framework to learn. It's the opposite of everything else Microsoft ships, and the crowd noticed — 528 stars in the December 3 window alone.</p>\n\n    <p>That's your ten. My pick? magnitude — an inference engine that turns the laptop you already own into the machine that runs the models is the kind of open source that actually shifts power. If I've got an hour free, I'm trying FreeHand first: a 200-word harness is either a toy or the start of something, and I want to know which.</p>\n\n    <p>Tomorrow's edition lands Saturday morning. The questions I'm watching: forma is two days into the fastest run I've seen all year — does it hold the crown a third day, or flame out like a firework? BugHunter is 951 stars from 36,000, orca is closing on 156,000, and Microsoft just walked into the minimal-harness race. Come back and see.</p>\n\n    <p class=\"footnote\">Star counts reflect the December 4 morning trending snapshot (GitHub Trending, ghtrends.dev, GitDiscover, CopoHub, gittrend.io, Pinrepo — Dec 4, 2026; star totals verified against api.github.com the same morning).</p>",
+    "projects": [
+      {
+        "rank": 1,
+        "name": "wrong-nebula/forma",
+        "stars": "★6,684, +3,766 today",
+        "desc": "A 1.2 MB pure-Rust rewrite of headless Blender, built for AI agents: a 3D B-rep modeling engine with a CLI, a WASM build and an MCP server, so an agent can shape real geometry instead of describing it. Created on December 2, 6,684 stars by this morning. Nothing else on the board is moving this fast, and now it's done it twice.",
+        "app": ""
+      },
+      {
+        "rank": 2,
+        "name": "stablyai/orca",
+        "stars": "★155,632, +2,306 today",
+        "desc": "Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. Past 155,000 stars and still the second-fastest riser on the board.",
+        "app": "https://orca.dev"
+      },
+      {
+        "rank": 3,
+        "name": "elementalsouls/Claude-BugHunter",
+        "stars": "★35,049, +1,170 today",
+        "desc": "Still number one on GitHub's frozen trending page, and still the story of the month: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 35,000 stars this morning and it's not slowing down.",
+        "app": "https://elementalsouls.github.io/Claude-BugHunter/"
+      },
+      {
+        "rank": 4,
+        "name": "morluto/rea",
+        "stars": "★489,100, +1,080 today",
+        "desc": "Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. Nearly half a million stars now.",
+        "app": "https://rea.tools"
+      },
+      {
+        "rank": 5,
+        "name": "mxhm11cr/WSM",
+        "stars": "★2,781, +1,073 today",
+        "desc": "Runs macOS applications on your Windows desktop, with a background runtime and integrated app windows. It's Wine in reverse, and it's the kind of idea that sounds impossible until somebody ships it. One honest flag: Apple's license terms for macOS components are the obvious question hanging over it.",
+        "app": ""
+      },
+      {
+        "rank": 6,
+        "name": "magnitudedev/magnitude",
+        "stars": "★9,694, +9,600 this week",
+        "desc": "An open-source inference engine that spreads models across your GPU, RAM and SSD so they run on everyday Macs and PCs — Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. It sat quiet since June, then gained nearly 9,600 stars this week and took the top spot on the weekly chart. The idea is simple: your whole machine is the accelerator, not just the graphics card.",
+        "app": "https://magnitude.dev"
+      },
+      {
+        "rank": 7,
+        "name": "firecrawl/firecrawl",
+        "stars": "★216,663, +966 today",
+        "desc": "The knowledge infrastructure for your agents. It turns entire websites into clean LLM-ready markdown, handling anti-bot protections, JavaScript rendering and dynamic pages along the way. If your agent needs to read the live internet instead of guessing from training data, this is the pipe. Past 216,000 stars.",
+        "app": "https://firecrawl.dev"
+      },
+      {
+        "rank": 8,
+        "name": "BaaRai/ARTEX",
+        "stars": "★31,844, +811 today",
+        "desc": "Self-hosted, autonomous penetration testing that keeps its receipts. A planner splits your goal into intents, workers run real tools, and every finding carries the captured request and response as evidence. Scope rules and approval gates keep the autonomous part inside authorized boundaries. One Go binary, no cloud account. Past 31,000 stars.",
+        "app": ""
+      },
+      {
+        "rank": 9,
+        "name": "obra/superpowers",
+        "stars": "★332,597, +704 today",
+        "desc": "An agentic skills framework and software development methodology that just works — the workflow layer a lot of the agent tools on this board are quietly built on. Past 332,000 stars, and the steadiest climber in the top ten.",
+        "app": ""
+      },
+      {
+        "rank": 10,
+        "name": "microsoft/FreeHand",
+        "stars": "★1,472, +528 today",
+        "desc": "Microsoft's minimal agent harness, and the debut on today's board: a runtime description of about 200 words, one bash tool, and context the model prunes itself. No rules, no scaffolding, no framework to learn. It's the opposite of everything else Microsoft ships, and the crowd noticed — 528 stars in the December 3 window alone.",
+        "app": "https://microsoft.github.io/FreeHand/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-03",
     "label": "Daily Edition — Thursday, December 3, 2026",
     "headline": "A 1.2 MB Rust Rewrite of Blender Took the Crown in Under a Day: Today's 10 Open-Source Breakouts",
     "html": "<p>I'll be honest: I woke up expecting nvdriver to still be sitting on top of the board. It picked up another thousand stars overnight — and it still lost the crown. A 1.2-megabyte Rust rewrite of headless Blender, built so AI agents can model in 3D, went from zero to 2,918 stars in under nineteen hours. That's the fastest I've seen a brand-new repo move all year, and it did it without a launch post anyone can point to.</p>\n\n    <p>Thursday, December 3, 2026 is the day the agents stopped asking for tools and started building their own. Half the board is still the agent-control race — orca past 153,000 stars, BugHunter still number one on the frozen trending page — but the fresh blood is weirder and more interesting: macOS apps running on Windows, a programming language written for agents instead of people, and the Xbox-on-PC wave refusing to die after the DMCA hit. Here's the ten.</p>\n\n    <p><strong>1. wrong-nebula/forma (★2,918, +2,918 today)</strong> — A 1.2 MB pure-Rust rewrite of headless Blender, built for AI agents: a 3D B-rep modeling engine with a CLI, a WASM build and an MCP server, so an agent can shape real geometry instead of describing it. Created yesterday evening, 2,918 stars by this morning. Nothing else on the board is moving this fast.</p>\n\n    <p><strong>2. stablyai/orca (★153,326, +2,570 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. Past 153,000 stars and still the second-fastest riser on the board.</p>\n\n    <p><strong>3. mxhm11cr/WSM (★1,708, +1,708 today)</strong> — Runs macOS applications on your Windows desktop, with a background runtime and integrated app windows. It's Wine in reverse, and it's the kind of idea that sounds impossible until somebody ships it. One honest flag: Apple's license terms for macOS components are the obvious question hanging over it.</p>\n\n    <p><strong>4. elementalsouls/Claude-BugHunter (★33,879, +1,379 today)</strong> — Still number one on GitHub's frozen trending page, and still the story of the month: 85 skills and 16 slash commands that turn Claude Code into a bug-hunting partner, built from 681 disclosed HackerOne reports across 24 vulnerability classes. It crossed 33,000 stars this morning and it's not slowing down.</p>\n\n    <p><strong>5. morluto/rea (★488,020, +1,248 today)</strong> — Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. Nearly half a million stars now.</p>\n\n    <p><strong>6. QuixiAI/nvdriver (★6,026, +1,085 today)</strong> — A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs, built as a drop-in replacement for the proprietary driver. Unmodified CUDA, PyTorch and nvidia-smi keep working, and it strips NVIDIA's software restrictions too: higher HBM2 clocks on a Tesla V100, P2P, ReBAR and NVENC. Yesterday's number one, still climbing.</p>\n\n    <p><strong>7. obra/superpowers (★331,893, +973 today)</strong> — An agentic skills framework and software development methodology that just works — the workflow layer a lot of the agent tools on this board are quietly built on. Past 331,000 stars, and the steadiest climber in the top ten.</p>\n\n    <p><strong>8. alesha-pro/llm.asm (★5,364, +660 today)</strong> — Qwen3-0.6B inference in 12 KB, a bare-metal bootable OS in 22 KB, and a from-scratch Mini-GPT trainer with a live Braille TUI in 32 KB — all in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. The most extreme engineering on today's board, and it fits in less space than a screenshot.</p>\n\n    <p><strong>9. baidu/Unlimited-SVG (★2,356, +564 today)</strong> — Baidu's multimodal model that redraws any image as a structured, editable SVG — layered, editable shapes instead of a stack of traced pixel paths. About half a billion active parameters, and one estimate puts local inference on a 12GB GPU. Eight days old and still gaining.</p>\n\n    <p><strong>10. ProjectLeonida/mandy (★5,303, +441 today)</strong> — A port interface for running Xbox games on PC. The wave didn't die when Take-Two DMCA'd VIctory — it forked, ported and kept shipping, and mandy is the second act. Past 5,000 stars now.</p>\n\n    <p>That's your ten. My pick? forma — a 1.2 MB tool that hands agents a skill no model has had before, shaping real 3D objects, is the kind of open source that opens a whole new lane. If I've got an hour free, I'm trying WSM first: macOS apps on a Windows desktop is either a party trick or the start of something, and I want to know which.</p>\n\n    <p>Tomorrow's edition lands Friday morning. The questions I'm watching: forma is less than a day old and already the fastest riser on GitHub — does it hold the crown, or flame out like a firework? BugHunter is 121 stars from 34,000, orca is closing on 155,000, and the Xbox-on-PC wave has now survived a DMCA and kept growing. Come back and see.</p>\n\n    <p class=\"footnote\">Star counts reflect the December 3 morning trending snapshot (GitHub Trending, Trendoday, Trendar, GitDiscover, Medium Day 294 — Dec 3, 2026; star totals verified against GitHub the same morning).</p>",
