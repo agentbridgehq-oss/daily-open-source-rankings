@@ -8,22 +8,22 @@ The **Top 10 open-source projects most likely to blow up**, ranked and written u
 2. **Create a free account** — https://daily-open-source-rankings.netlify.app/join.html — name + email, and the Top 10 lands in your inbox every morning. Free forever, no card, unsubscribe anytime.
 3. **Grab the free Starter Stack** — 12 free tools that replace paid subscriptions, on the Stan store: https://stan.store/hunter82
 
-## Latest Top 10 — December 3, 2026
+## Latest Top 10 — December 4, 2026
 
-**A free tool smaller than a photo just rebuilt the world's best free 3D program — now AI can build real 3D models for you.** The #1 tool today is a tiny 1.2 MB download that recreates Blender — the free program artists use to build 3D models — in a form AI can drive directly, so it can shape real 3D objects instead of just describing them. It went from zero to nearly 3,000 fans in under a day, the fastest rise this year. Also on the list: a way to run Mac apps on your Windows PC, and the Xbox-games-on-PC wave is still going after the takedown. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
+**A free tool smaller than a photo just taught your AI to build real 3D models — and it doubled overnight.** The #1 tool today is a tiny 1.2 MB download that recreates Blender — the free program artists use to build 3D models — in a form AI can drive directly, so it can shape real 3D objects instead of just describing them. It went from zero to 6,684 fans in two days, the fastest rise this year, and it's done it twice. Also on the list: a free tool that runs AI models on the laptop you already own — no fancy graphics card needed — and Microsoft's own minimal AI helper, described in about 200 words. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
 
 Read the full list free: https://daily-open-source-rankings.netlify.app — a new Top 10 lands every morning. Subscribe on the site and it comes to your inbox.
 
-1. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+2,918 today) — https://github.com/wrong-nebula/forma
-2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+2,570) — https://github.com/stablyai/orca
-3. **WSM** — run Mac apps on your Windows PC (+1,708) — https://github.com/mxhm11cr/WSM
-4. **Claude-BugHunter** — 85 add-ons that help your coding helper find security holes before hackers do (+1,379) — https://github.com/elementalsouls/Claude-BugHunter
-5. **rea** — point your AI helper at any app and it explains how the app works (+1,248) — https://github.com/morluto/rea
-6. **nvdriver** — a free replacement driver that unlocks hidden features on your own graphics card (+1,085) — https://github.com/QuixiAI/nvdriver
-7. **superpowers** — a step-by-step method for building software with AI helpers (+973) — https://github.com/obra/superpowers
-8. **llm.asm** — a whole AI that fits in 12 KB, smaller than a photo (+660) — https://github.com/alesha-pro/llm.asm
-9. **Unlimited-SVG** — turns any picture into a drawing you can edit, layer by layer (+564) — https://github.com/baidu/Unlimited-SVG
-10. **mandy** — the Xbox-games-on-PC rebuild keeps going under a new name (+441) — https://github.com/ProjectLeonida/mandy
+1. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+3,766 today) — https://github.com/wrong-nebula/forma
+2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+2,306) — https://github.com/stablyai/orca
+3. **Claude-BugHunter** — 85 add-ons that help your coding helper find security holes before hackers do (+1,170) — https://github.com/elementalsouls/Claude-BugHunter
+4. **rea** — point your AI helper at any app and it explains how the app works (+1,080) — https://github.com/morluto/rea
+5. **WSM** — run Mac apps on your Windows PC (+1,073) — https://github.com/mxhm11cr/WSM
+6. **magnitude** — runs AI models on the laptop you already own, using your whole machine, not just the graphics card (+9,600 this week) — https://github.com/magnitudedev/magnitude
+7. **firecrawl** — turns whole websites into clean text your AI helper can actually read (+966) — https://github.com/firecrawl/firecrawl
+8. **ARTEX** — a self-hosted security checker that keeps the receipts for every finding (+811) — https://github.com/BaaRai/ARTEX
+9. **superpowers** — a step-by-step method for building software with AI helpers (+704) — https://github.com/obra/superpowers
+10. **FreeHand** — Microsoft's minimal AI helper: about 200 words of instructions, one tool, nothing else (+528) — https://github.com/microsoft/FreeHand
 
 Want the step-by-step system for using AI to make money? That's on the Stan store: https://stan.store/hunter82
 
