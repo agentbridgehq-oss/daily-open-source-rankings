@@ -8,22 +8,22 @@ The **Top 10 open-source projects most likely to blow up**, ranked and written u
 2. **Create a free account** — https://daily-open-source-rankings.netlify.app/join.html — name + email, and the Top 10 lands in your inbox every morning. Free forever, no card, unsubscribe anytime.
 3. **Grab the free Starter Stack** — 12 free tools that replace paid subscriptions, on the Stan store: https://stan.store/hunter82
 
-## Latest Top 10 — December 4, 2026
+## Latest Top 10 — December 5, 2026
 
-**A free tool smaller than a photo just taught your AI to build real 3D models — and it doubled overnight.** The #1 tool today is a tiny 1.2 MB download that recreates Blender — the free program artists use to build 3D models — in a form AI can drive directly, so it can shape real 3D objects instead of just describing them. It went from zero to 6,684 fans in two days, the fastest rise this year, and it's done it twice. Also on the list: a free tool that runs AI models on the laptop you already own — no fancy graphics card needed — and Microsoft's own minimal AI helper, described in about 200 words. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
+**AI legend Andrew Ng just released a free desktop coworker — it researches, writes and reviews code for you, and asks your permission before doing anything that matters.** And the #1 tool is still the tiny 1.2 MB download that recreates Blender — the free program artists use to build 3D models — in a form AI can drive directly, so it can shape real 3D objects instead of just describing them. Three days at #1, 8,640 fans and counting. Also on the list: a tool that runs Mac apps on your Windows PC, and one that boots full Linux on your phone. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
 
 Read the full list free: https://daily-open-source-rankings.netlify.app — a new Top 10 lands every morning. Subscribe on the site and it comes to your inbox.
 
-1. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+3,766 today) — https://github.com/wrong-nebula/forma
-2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+2,306) — https://github.com/stablyai/orca
-3. **Claude-BugHunter** — 85 add-ons that help your coding helper find security holes before hackers do (+1,170) — https://github.com/elementalsouls/Claude-BugHunter
-4. **rea** — point your AI helper at any app and it explains how the app works (+1,080) — https://github.com/morluto/rea
-5. **WSM** — run Mac apps on your Windows PC (+1,073) — https://github.com/mxhm11cr/WSM
-6. **magnitude** — runs AI models on the laptop you already own, using your whole machine, not just the graphics card (+9,600 this week) — https://github.com/magnitudedev/magnitude
-7. **firecrawl** — turns whole websites into clean text your AI helper can actually read (+966) — https://github.com/firecrawl/firecrawl
-8. **ARTEX** — a self-hosted security checker that keeps the receipts for every finding (+811) — https://github.com/BaaRai/ARTEX
-9. **superpowers** — a step-by-step method for building software with AI helpers (+704) — https://github.com/obra/superpowers
-10. **FreeHand** — Microsoft's minimal AI helper: about 200 words of instructions, one tool, nothing else (+528) — https://github.com/microsoft/FreeHand
+1. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+1,956 today) — https://github.com/wrong-nebula/forma
+2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+1,827) — https://github.com/stablyai/orca
+3. **rea** — point your AI helper at any app and it explains how the app works (+940) — https://github.com/morluto/rea
+4. **WSM** — run Mac apps on your Windows PC (+716) — https://github.com/mxhm11cr/WSM
+5. **skills** — the working setup of one of the best TypeScript teachers on the internet, open for anyone to copy (+694) — https://github.com/mattpocock/skills
+6. **FreeHand** — Microsoft's minimal AI helper: about 200 words of instructions, one tool, nothing else (+557) — https://github.com/microsoft/FreeHand
+7. **superpowers** — a step-by-step method for building software with AI helpers (+472) — https://github.com/obra/superpowers
+8. **openworker** — Andrew Ng's free desktop AI coworker: researches, writes, reviews code and runs tasks, and asks your permission first (+297) — https://github.com/andrewyng/openworker
+9. **openui** — turns your component library into instructions so the AI draws a real, working interface instead of a picture of one (+231) — https://github.com/thesysdev/openui
+10. **Droidspaces-OSS** — boots full Linux on a rooted Android phone, so your phone becomes a Linux computer in your pocket (+135) — https://github.com/ravindu644/Droidspaces-OSS
 
 Want the step-by-step system for using AI to make money? That's on the Stan store: https://stan.store/hunter82
 
