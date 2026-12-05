@@ -35,4 +35,5 @@ window.VIDEOS = [
   { src: '/assets/vid-pool-2026-12-02.mp4', poster: '/assets/vid-pool-2026-12-02-poster.jpg', title: 'A Rust driver that wants to replace NVIDIA\'s own', sub: 'QuixiAI/nvdriver — #1 on Dec 2.' },
   { src: '/assets/vid-pool-2026-12-03.mp4', poster: '/assets/vid-pool-2026-12-03-poster.jpg', title: 'A Rust rewrite of Blender, built for agents', sub: 'wrong-nebula/forma — #1 on Dec 3.' },
   { src: '/assets/vid-pool-2026-12-04.mp4', poster: '/assets/vid-pool-2026-12-04-poster.jpg', title: 'A Rust rewrite of Blender, built for agents', sub: 'wrong-nebula/forma — #1 on Dec 4.' },
+  { src: '/assets/vid-pool-2026-12-05.mp4', poster: '/assets/vid-pool-2026-12-05-poster.jpg', title: 'Agents that shape real 3D', sub: 'wrong-nebula/forma — #1 on Dec 5.' },
 ];
