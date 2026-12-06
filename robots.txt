@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daily-open-source-rankings.netlify.app/sitemap.xml

@@ -2,15 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://daily-open-source-rankings.netlify.app/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://daily-open-source-rankings.netlify.app/join.html</loc>
+    <loc>https://daily-open-source-rankings.netlify.app/community.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/about.html</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/join.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://daily-open-source-rankings.netlify.app/answers/best-free-alternative-to-chatgpt.html</loc>
@@ -25,45 +37,111 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://daily-open-source-rankings.netlify.app/about.html</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://daily-open-source-rankings.netlify.app/privacy.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://daily-open-source-rankings.netlify.app/thanks.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-05-evening.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-22.html</loc>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>never</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-06-morning.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-18.html</loc>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>never</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-06-evening.html</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-17.html</loc>
+    <lastmod>2026-11-17</lastmod>
     <changefreq>never</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-16.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-15.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-14.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-13.html</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-12.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-11.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-10.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-09.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-08.html</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-07.html</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>never</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-06-morning.html</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-06-evening.html</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daily-open-source-rankings.netlify.app/editions/2026-11-05-evening.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
