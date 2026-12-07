@@ -8,24 +8,24 @@ The **Top 10 open-source projects most likely to blow up**, ranked and written u
 2. **Create a free account** — https://daily-open-source-rankings.netlify.app/join.html — name + email, and the Top 10 lands in your inbox every morning. Free forever, no card, unsubscribe anytime.
 3. **Grab the free Starter Stack** — 12 free tools that replace paid subscriptions, on the Stan store: https://stan.store/hunter82
 
-## Latest Top 10 — December 5, 2026
+## Latest Top 10 — December 6, 2026
 
-**AI legend Andrew Ng just released a free desktop coworker — it researches, writes and reviews code for you, and asks your permission before doing anything that matters.** And the #1 tool is still the tiny 1.2 MB download that recreates Blender — the free program artists use to build 3D models — in a form AI can drive directly, so it can shape real 3D objects instead of just describing them. Three days at #1, 8,640 fans and counting. Also on the list: a tool that runs Mac apps on your Windows PC, and one that boots full Linux on your phone. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
+**Your AI helper can't search your own files — this free tool fixes that.** It turns your documents, notes and PDFs into a search engine your AI can actually ask questions to, and it just beat everything else today by 166 votes. The tiny tool that lets AI build real 3D models ruled for three days and is still #2, and the list also has a free app that runs big AI models right on your own computer — no account needed. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
 
 Read the full list free: https://daily-open-source-rankings.netlify.app — a new Top 10 lands every morning. Subscribe on the site and it comes to your inbox.
 
-1. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+1,956 today) — https://github.com/wrong-nebula/forma
-2. **orca** — run all your AI coding helpers from your phone or desktop, in one place (+1,827) — https://github.com/stablyai/orca
-3. **rea** — point your AI helper at any app and it explains how the app works (+940) — https://github.com/morluto/rea
-4. **WSM** — run Mac apps on your Windows PC (+716) — https://github.com/mxhm11cr/WSM
-5. **skills** — the working setup of one of the best TypeScript teachers on the internet, open for anyone to copy (+694) — https://github.com/mattpocock/skills
-6. **FreeHand** — Microsoft's minimal AI helper: about 200 words of instructions, one tool, nothing else (+557) — https://github.com/microsoft/FreeHand
-7. **superpowers** — a step-by-step method for building software with AI helpers (+472) — https://github.com/obra/superpowers
-8. **openworker** — Andrew Ng's free desktop AI coworker: researches, writes, reviews code and runs tasks, and asks your permission first (+297) — https://github.com/andrewyng/openworker
-9. **openui** — turns your component library into instructions so the AI draws a real, working interface instead of a picture of one (+231) — https://github.com/thesysdev/openui
-10. **Droidspaces-OSS** — boots full Linux on a rooted Android phone, so your phone becomes a Linux computer in your pocket (+135) — https://github.com/ravindu644/Droidspaces-OSS
+1. **xerj** — turns your documents, notes and PDFs into a search engine your AI helper can actually ask questions to (+2,185 today) — https://github.com/xerj-org/xerj
+2. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+2,019) — https://github.com/wrong-nebula/forma
+3. **orca** — run a fleet of AI coding helpers from your phone or desktop, in one place (+1,875) — https://github.com/stablyai/orca
+4. **awesome-design-md** — a collection of design notes that teach your AI helper good taste, so the websites it builds actually look good (+1,600) — https://github.com/VoltAgent/awesome-design-md
+5. **openui** — the open standard for interfaces that AI builds itself, so the same AI-built screen works anywhere (+1,047) — https://github.com/thesysdev/openui
+6. **rea** — point your AI helper at any app and it explains how the app works (+910) — https://github.com/morluto/rea
+7. **skills** — the working setup of one of the best TypeScript teachers on the internet, open for anyone to copy (+881) — https://github.com/mattpocock/skills
+8. **t3code** — one remote control for every AI coding helper already on your computer (+806) — https://github.com/pingdotgg/t3code
+9. **Strata** — a free app that runs big AI models right on your own computer: chat, coding and images, no account needed (+804) — https://github.com/Niko1221/Strata
+10. **infisical** — keeps the passwords and secret keys your AI helpers use in one safe place (+499) — https://github.com/Infisical/infisical
 
-Want the step-by-step system for using AI to make money? That's on the Stan store: https://stan.store/hunter82
+Want the step-by-step AI guides? That's on the Stan store: https://stan.store/hunter82
 
 **Live site:** https://daily-open-source-rankings.netlify.app — an interactive station with an animated background, a slide-out side panel with an AI assistant that searches the full archive, and video screens that rotate every couple of hours — including the host, at work in the Operator Suite office.
 
