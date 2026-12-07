@@ -1,6 +1,84 @@
 [
   {
     "id": "today",
+    "label": "Daily Edition — Monday, December 7, 2026",
+    "headline": "An Xbox Compatibility Layer Did 3,700 Stars in a Day — and the Board's New Obsession Is Control: Today's 10 Open-Source Breakouts",
+    "html": "<p>I'll be honest: I did not have \"Xbox games on Windows\" on my bingo card for a Monday morning. A compatibility layer that runs Xbox Series games on a PC did 3,700 stars in a single day — the biggest one-day jump I've tracked all year — and it did it two days after being created. That's the board today: fast, weird, and not asking permission.</p>\n\n<p>Monday, December 7, 2026 is the chart's second day back from its two-week freeze, and it's moving like it has something to prove. Six of the ten here are fresh faces, and the theme running through the list is control — who decides what an agent may do, what runs on your own hardware, and what your computer is allowed to play. Ten projects, all free, all open source. Here's the ten.</p>\n\n<p><strong>1. larpcity/larp (★7,699, +3,700 today)</strong> — An Xbox Series to Windows compatibility layer, built in HLSL and released under the GPL: the source that lets Xbox Series games run on a Windows PC, with no game files or assets included. Created on December 5, past 7,600 stars by this morning. The wildest idea on the board, and the fastest riser I've seen this year — the obvious question, what the platform holders think of it, is the only thing that could slow it down.</p>\n\n<p><strong>2. stablyai/orca (★162,156, +2,822 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. Past 162,000 stars, and still the second-fastest riser on the board.</p>\n\n<p><strong>3. Niko1221/Strata (★55,466, +2,774 today)</strong> — A free, open-source desktop app for running big AI models on your own computer: chat, coding and image work, no account required, one installer per system, with model packs sized to your graphics card. Its own fork, Basalt, is now climbing behind it — the local-AI wave is mature enough to split by hardware. Past 55,000 stars.</p>\n\n<p><strong>4. RinDig/icm-architect (★7,934, +2,723 today)</strong> — An agent skill that turns any process, idea or problem into a folder-based workspace: numbered folders carry the sequence, the hierarchy decides what context each step sees, plain Markdown files carry the state. One agent reading the right file replaces a team of agents. It led today's board outright, and the claim behind it — folders instead of orchestration code — is the kind of simple idea that either changes how people build agents or quietly fades. Past 7,900 stars.</p>\n\n<p><strong>5. Ray-lea/Argus (★7,874, +1,900 today)</strong> — A modern Windows task manager, rebuilt in Rust with the GPUI kit. Task Manager is the app every Windows user opens when something goes wrong, and this one rethinks it from scratch: fast, clean, and open source. Nearly 1,900 stars in a day for a utility nobody asked for and everybody will try.</p>\n\n<p><strong>6. wrong-nebula/forma (★12,148, +1,489 today)</strong> — A 1.2 MB pure-Rust rewrite of headless Blender, built for AI agents: a 3D B-rep modeling engine with a CLI, a WASM build and an MCP server, so an agent can shape real geometry instead of describing it. Dethroned yesterday after three days at number one, and still the sixth-fastest riser on the board — past 12,000 stars now.</p>\n\n<p><strong>7. ibelick/skills (★2,216, +1,300 today)</strong> — A skills collection for making things with agents, in the open SKILL.md format every major coding agent can read. The smallest repo on the board by total stars, and one of the fastest climbers of the day — proof that the skills layer is still the cheapest way to make an agent useful. Past 2,200 stars.</p>\n\n<p><strong>8. thesysdev/openui (★20,031, +1,276 today)</strong> — The open standard for generative UI: a framework-agnostic spec for interfaces that models generate themselves, so the same AI-built component works anywhere. Past 20,000 stars, a thousand a day three days running — the standard is becoming the default faster than anyone expected.</p>\n\n<p><strong>9. microsoft/FreeHand (★4,473, +1,100 today)</strong> — Microsoft's minimal agent harness, and the strangest thing to come out of Redmond in years: a runtime description of about 200 words, one bash tool, and context the model prunes itself. No rules, no scaffolding, no framework to learn — and in Microsoft's own tests it beats the big harnesses at the lowest cost. Past 4,400 stars.</p>\n\n<p><strong>10. andrewyng/openworker (★21,777, +427 today)</strong> — Andrew Ng's desktop AI coworker, in open beta: it researches, writes, reviews code and runs scheduled jobs across your connected tools, with approval gates before it does anything that matters. The Harness SDK underneath it — TypeScript, with a Rust engine — handles the agent loop, tool calls, approvals and sessions for other apps. Past 21,000 stars on the name alone.</p>\n\n<p>That's your ten. My pick? icm-architect — the idea that a well-organized folder beats a multi-agent framework is either brilliantly simple or a beautiful dead end, and I want to find out which. If I've got an hour free, I'm trying Argus first: Task Manager is the app every Windows user opens daily, and a Rust rebuild is long overdue.</p>\n\n<p>Tomorrow's edition lands Tuesday morning. The questions I'm watching: larp is two days old and already past 7,600 stars — does a compatibility layer keep that pace once the platform questions start? orca is closing on 163,000, Strata's fork Basalt is climbing behind it, and openworker is still early in its beta — does the Ng name carry it past 22,000? Come back and see.</p>\n\n<p class=\"footnote\">Star counts reflect the December 7 morning trending snapshot (GitHub Trending, gittrend.io, Baozilla Tech Daily Day 298 — Dec 7, 2026; star totals verified against api.github.com the same morning).</p>",
+    "projects": [
+      {
+        "rank": 1,
+        "name": "larpcity/larp",
+        "stars": "★7,699, +3,700 today",
+        "desc": "An Xbox Series to Windows compatibility layer, built in HLSL and released under the GPL: the source that lets Xbox Series games run on a Windows PC, with no game files or assets included.",
+        "app": ""
+      },
+      {
+        "rank": 2,
+        "name": "stablyai/orca",
+        "stars": "★162,156, +2,822 today",
+        "desc": "Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime.",
+        "app": "https://orca.dev"
+      },
+      {
+        "rank": 3,
+        "name": "Niko1221/Strata",
+        "stars": "★55,466, +2,774 today",
+        "desc": "A free, open-source desktop app for running big AI models on your own computer: chat, coding and image work, no account required, one installer per system, with model packs sized to your graphics card.",
+        "app": ""
+      },
+      {
+        "rank": 4,
+        "name": "RinDig/icm-architect",
+        "stars": "★7,934, +2,723 today",
+        "desc": "An agent skill that turns any process, idea or problem into a folder-based workspace: numbered folders carry the sequence, the hierarchy decides what context each step sees, plain Markdown files carry the state.",
+        "app": ""
+      },
+      {
+        "rank": 5,
+        "name": "Ray-lea/Argus",
+        "stars": "★7,874, +1,900 today",
+        "desc": "A modern Windows task manager, rebuilt in Rust with the GPUI kit — fast, clean, and open source.",
+        "app": "https://argustask.com"
+      },
+      {
+        "rank": 6,
+        "name": "wrong-nebula/forma",
+        "stars": "★12,148, +1,489 today",
+        "desc": "A 1.2 MB pure-Rust rewrite of headless Blender, built for AI agents: a 3D B-rep modeling engine with a CLI, a WASM build and an MCP server, so an agent can shape real geometry instead of describing it.",
+        "app": ""
+      },
+      {
+        "rank": 7,
+        "name": "ibelick/skills",
+        "stars": "★2,216, +1,300 today",
+        "desc": "A skills collection for making things with agents, in the open SKILL.md format every major coding agent can read.",
+        "app": "https://ibelick.com/skills"
+      },
+      {
+        "rank": 8,
+        "name": "thesysdev/openui",
+        "stars": "★20,031, +1,276 today",
+        "desc": "The open standard for generative UI: a framework-agnostic spec for interfaces that models generate themselves, so the same AI-built component works anywhere.",
+        "app": "https://www.openui.com"
+      },
+      {
+        "rank": 9,
+        "name": "microsoft/FreeHand",
+        "stars": "★4,473, +1,100 today",
+        "desc": "Microsoft's minimal agent harness: a runtime description of about 200 words, one bash tool, and context the model prunes itself — no rules, no scaffolding, no framework to learn.",
+        "app": "https://microsoft.github.io/FreeHand/"
+      },
+      {
+        "rank": 10,
+        "name": "andrewyng/openworker",
+        "stars": "★21,777, +427 today",
+        "desc": "Andrew Ng's desktop AI coworker, in open beta: it researches, writes, reviews code and runs scheduled jobs across your connected tools, with approval gates before it does anything that matters.",
+        "app": "http://openworker.com"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06",
     "label": "Daily Edition — Sunday, December 6, 2026",
     "headline": "forma's Three-Day Reign Ends by 166 Stars — a Rust Search Engine Takes the Crown as GitHub's Chart Finally Thaws: Today's 10 Open-Source Breakouts",
     "html": "<p>I'll be honest: I didn't think forma could lose. Three straight days at number one, 2,019 more stars overnight, past 10,000 in four days — and it still lost. A Rust search engine built for AI agents edged it out by 166 stars, and that's the whole story of this board right now: nobody gets to rest.</p>\n\n<p>Sunday, December 6, 2026 is the day GitHub's trending page finally thawed for real. After two weeks frozen on the same sixteen names, the fresh list that showed up yesterday stuck — fourteen repos, almost none of them overlapping the frozen set — and today's board mixes the old guard still climbing with new names crashing the party. Six of the ten here weren't on yesterday's list at all. Ten projects, all free, all open source. Here's the ten.</p>\n\n<p><strong>1. xerj-org/xerj (★25,046, +2,185 today)</strong> — One Rust binary that turns your code, docs, logs and PDFs into a search engine your agents can actually query, with an MCP server on top so any bot can ask it questions. It was a quiet October pick at 5,900 stars; this morning it's the top of the chart. Every agent in the world needs to search its own files, and this one does it in a single binary.</p>\n\n<p><strong>2. wrong-nebula/forma (★10,659, +2,019 today)</strong> — A 1.2 MB pure-Rust rewrite of headless Blender, built for AI agents: a 3D B-rep modeling engine with a CLI, a WASM build and an MCP server, so an agent can shape real geometry instead of describing it. Three days at number one, then dethroned by 166 stars — and still the second-fastest riser on the board.</p>\n\n<p><strong>3. stablyai/orca (★159,334, +1,875 today)</strong> — Run a fleet of coding-agent bots with your own subscriptions — Claude Code, Grok, Agy, Codex — each in its own git worktree, on desktop, mobile or a remote runtime. Start a thread at your desk, approve the next step from your phone, compare two agents' attempts at the same task. Past 159,000 stars and still climbing like a debut.</p>\n\n<p><strong>4. VoltAgent/awesome-design-md (★135,418, +1,600 today)</strong> — A catalogue of DESIGN.md files: plain-Markdown design notes describing the look of well-known sites — colours, type, components, layout rules — that you drop into a project so a coding agent builds UI in that style. It led today's trending board outright, and it's the simplest idea on the list: teach the agent taste, not just tools.</p>\n\n<p><strong>5. thesysdev/openui (★18,755, +1,047 today)</strong> — The open standard for generative UI: a framework-agnostic spec for interfaces that models generate themselves, so the same AI-built component works anywhere. A thousand stars in a day, two days running — the standard is becoming the default faster than anyone expected.</p>\n\n<p><strong>6. morluto/rea (★490,950, +910 today)</strong> — Point your agent at any app and learn how it works. It pulls apart native binaries through Hopper or Ghidra, JavaScript and Electron apps, .NET assemblies and websites, then explains how a feature works — with the evidence, and the limits, behind each conclusion. The analysis runs locally. 9,050 stars from half a million.</p>\n\n<p><strong>7. mattpocock/skills (★340,897, +881 today)</strong> — Skills for real engineers, straight from Matt Pocock's own .agents directory. The most-starred personal skills collection on GitHub, still adding nearly 900 stars a day — proof the skills layer isn't a fad, it's the new default way to steer an agent.</p>\n\n<p><strong>8. pingdotgg/t3code (★90,707, +806 today)</strong> — One control surface for every coding agent already installed on your machine — Claude Code, Codex and more — from any computer or phone. From the T3 team, past 90,000 stars, and the quiet answer to the question every multi-agent shop keeps asking: how do I watch all of them at once?</p>\n\n<p><strong>9. Niko1221/Strata (★52,692, +804 today)</strong> — A free, open-source desktop app for running big AI models on your own computer: chat, coding and image work, no account required, one installer per system, with an inference engine that targets NVIDIA, AMD, Intel Arc and Apple hardware. Created in September, past 52,000 stars, and the local-AI wave keeps getting easier to join.</p>\n\n<p><strong>10. Infisical/infisical (★32,281, +499 today)</strong> — The open-source platform for securing secrets, certificates, access — and now AI agent credentials — in one place. Agents are getting keys to everything, and somebody has to hold those keys; 499 stars today says the crowd agrees it's this one. Past 32,000 stars.</p>\n\n<p>That's your ten. My pick? xerj — a search engine your agents can query is the missing piece in every agent setup I've seen, and a single Rust binary is the right shape for it. If I've got an hour free, I'm trying awesome-design-md first: drop one file in a project and watch your agent's taste change overnight.</p>\n\n<p>Tomorrow's edition lands Monday morning. The questions I'm watching: forma lost the crown by 166 stars — does it take it back, or is xerj's lead the start of a run? orca is 666 stars from 160,000, rea is 9,050 from half a million, and the local-AI wave now owns four of the ten spots on this board. Come back and see.</p>\n\n<p class=\"footnote\">Star counts reflect the December 6 morning trending snapshot (GitHub Trending, luongnv.com digest, blog.mpdev.dev, ghtrends.dev — Dec 6, 2026; star totals verified against api.github.com the same morning).</p>",

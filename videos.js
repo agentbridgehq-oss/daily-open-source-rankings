@@ -37,4 +37,5 @@ window.VIDEOS = [
   { src: '/assets/vid-pool-2026-12-04.mp4', poster: '/assets/vid-pool-2026-12-04-poster.jpg', title: 'A Rust rewrite of Blender, built for agents', sub: 'wrong-nebula/forma — #1 on Dec 4.' },
   { src: '/assets/vid-pool-2026-12-05.mp4', poster: '/assets/vid-pool-2026-12-05-poster.jpg', title: 'Agents that shape real 3D', sub: 'wrong-nebula/forma — #1 on Dec 5.' },
   { src: '/assets/vid-pool-2026-12-06.mp4', poster: '/assets/vid-pool-2026-12-06-poster.jpg', title: 'A search engine your agents can query', sub: 'xerj-org/xerj — #1 on Dec 6.' },
+  { src: '/assets/vid-pool-2026-12-07.mp4', poster: '/assets/vid-pool-2026-12-07-poster.jpg', title: 'Xbox games, running on Windows', sub: 'larpcity/larp — #1 on Dec 7.' },
 ];
