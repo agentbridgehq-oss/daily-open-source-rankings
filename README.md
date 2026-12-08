@@ -8,22 +8,22 @@ The **Top 10 open-source projects most likely to blow up**, ranked and written u
 2. **Create a free account** — https://daily-open-source-rankings.netlify.app/join.html — name + email, and the Top 10 lands in your inbox every morning. Free forever, no card, unsubscribe anytime.
 3. **Grab the free Starter Stack** — 12 free tools that replace paid subscriptions, on the Stan store: https://stan.store/hunter82
 
-## Latest Top 10 — December 6, 2026
+## Latest Top 10 — December 7, 2026
 
-**Your AI helper can't search your own files — this free tool fixes that.** It turns your documents, notes and PDFs into a search engine your AI can actually ask questions to, and it just beat everything else today by 166 votes. The tiny tool that lets AI build real 3D models ruled for three days and is still #2, and the list also has a free app that runs big AI models right on your own computer — no account needed. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
+**Xbox games on your PC — no console needed?** A free tool released just two days ago lets Xbox Series games run on Windows, and 3,700 people grabbed it in a single day. It's today's #1 — and it's only the start of the list. Also in the Top 10: a free way to run a team of coding helpers with the subscriptions you already pay for, a free desktop app that runs big AI models on your own computer with no account needed, and AI legend Andrew Ng's free desktop coworker. Every one is free, open source, and explained in plain English: what it does, why you'd want it, no tech degree needed.
 
 Read the full list free: https://daily-open-source-rankings.netlify.app — a new Top 10 lands every morning. Subscribe on the site and it comes to your inbox.
 
-1. **xerj** — turns your documents, notes and PDFs into a search engine your AI helper can actually ask questions to (+2,185 today) — https://github.com/xerj-org/xerj
-2. **forma** — rebuilds the free 3D program Blender so AI can build real 3D models for you (+2,019) — https://github.com/wrong-nebula/forma
-3. **orca** — run a fleet of AI coding helpers from your phone or desktop, in one place (+1,875) — https://github.com/stablyai/orca
-4. **awesome-design-md** — a collection of design notes that teach your AI helper good taste, so the websites it builds actually look good (+1,600) — https://github.com/VoltAgent/awesome-design-md
-5. **openui** — the open standard for interfaces that AI builds itself, so the same AI-built screen works anywhere (+1,047) — https://github.com/thesysdev/openui
-6. **rea** — point your AI helper at any app and it explains how the app works (+910) — https://github.com/morluto/rea
-7. **skills** — the working setup of one of the best TypeScript teachers on the internet, open for anyone to copy (+881) — https://github.com/mattpocock/skills
-8. **t3code** — one remote control for every AI coding helper already on your computer (+806) — https://github.com/pingdotgg/t3code
-9. **Strata** — a free app that runs big AI models right on your own computer: chat, coding and images, no account needed (+804) — https://github.com/Niko1221/Strata
-10. **infisical** — keeps the passwords and secret keys your AI helpers use in one safe place (+499) — https://github.com/Infisical/infisical
+1. **larp** — play Xbox Series games on a Windows PC, no console needed (+3,700 today) — https://github.com/larpcity/larp
+2. **orca** — run a team of coding helpers with the subscriptions you already pay for, from your desk or your phone (+2,822) — https://github.com/stablyai/orca
+3. **Strata** — a free app that runs big AI models right on your own computer: chat, coding and images, no account needed (+2,774) — https://github.com/Niko1221/Strata
+4. **icm-architect** — turn any process or idea into a simple folder plan your AI helper can follow step by step (+2,723) — https://github.com/RinDig/icm-architect
+5. **Argus** — Windows Task Manager, rebuilt from scratch: faster, cleaner, free (+1,900) — https://github.com/Ray-lea/Argus
+6. **forma** — a tiny free tool that lets AI build real 3D models for you (+1,489) — https://github.com/wrong-nebula/forma
+7. **skills** — a free collection of ready-made skills that make your AI helper more useful (+1,300) — https://github.com/ibelick/skills
+8. **openui** — the open standard for interfaces that AI builds itself, so the same AI-built screen works anywhere (+1,276) — https://github.com/thesysdev/openui
+9. **FreeHand** — Microsoft's minimal AI helper setup: about 200 words of instructions and one tool (+1,100) — https://github.com/microsoft/FreeHand
+10. **openworker** — Andrew Ng's free desktop AI coworker: researches, writes and reviews code for you (+427) — https://github.com/andrewyng/openworker
 
 Want the step-by-step AI guides? That's on the Stan store: https://stan.store/hunter82
 
