@@ -513,7 +513,7 @@
         "name": "gary23w/f-ck_data_brokers",
         "stars": "★3,439, +1,079 today",
         "desc": "A free Python script that sends opt-out and deletion requests to data brokers on your behalf. No dashboard, no subscription, no \"privacy suite\" upsell — just a script that does the tedious paperwork of getting your name off the lists that sell it. Four days old, and the most useful thing here for anyone who isn't a developer.",
-        "app": "https://agent.garrettstimpson.ca/remove"
+        "app": "https://databrokers.dev/"
       },
       {
         "rank": 7,
