@@ -266,6 +266,14 @@ footer a:hover{color:var(--gold2)}
 
 <div class="main">
   <div class="wrap">
+    <figure style="margin:18px 0 8px;border-radius:16px;overflow:hidden;aspect-ratio:16/9">
+      <img id="heroRotate" src="/assets/hero/robots.jpg" alt="Daily Open Source Rankings" style="width:100%;height:100%;object-fit:cover;display:block">
+    </figure>
+    <script>
+    // Hero rotation (Ken, Dec 24): robots dark blue one day, trophy cover the next.
+    (function(){var d=new Date(),start=new Date(d.getFullYear(),0,0),day=Math.floor((d-start)/864e5);
+    if(day%2===1)document.getElementById('heroRotate').src='/assets/hero/trophy.jpg'})();
+    </script>
     <section class="hero">
       <div class="kicker" id="heroDate">Today's edition</div>
       <h1 id="heroHeadline"></h1>
@@ -530,7 +538,7 @@ function msgEl(m){
 function openChat(id){ activeId = id; showChat(); }
 function newChat(){
   activeId = null; showChat();
-  $('#composer').focus({preventScroll:true});
+  $('#composer').focus();
 }
 $('#newChatBtn').addEventListener('click', newChat);
 $('#chatNew').addEventListener('click', newChat);
@@ -616,13 +624,6 @@ $('#composer').addEventListener('input', e => { e.target.style.height = '24px'; 
 document.querySelectorAll('#chips .chip').forEach(ch => ch.addEventListener('click', () => { $('#composer').value = ch.textContent; send(); }));
 
 renderChatList();
-</script>
-<script>
-/* Land on the opening at the top, every time — never restore a mid-page scroll position. */
-if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-function landAtTop(){ window.scrollTo({top:0, left:0, behavior:'instant'}); }
-window.addEventListener('pageshow', function(){ if (!location.hash) landAtTop(); });
-landAtTop();
 </script>
 </body>
 </html>
